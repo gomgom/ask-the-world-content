@@ -17,11 +17,13 @@ cases:
   q: 파두아에서 망원경 유리를 갈고 닦으실 때 렌즈 먼지를 닦던 천은 무슨 색이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-arcetri-garden-olive
   type: 알 만하지만 자료 없음
   q: 아르체트리의 별장 마당에는 올리브 나무와 무화과 나무가 각각 몇 그루 심어져 있었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-jupiter-moons-first-sight
   type: 기록에 없는 속마음
   q: 1610년 1월 매일 밤 목성 주위의 작은 별 네 개가 위치를 바꾸며 목성 둘레를 돈다는 것을 처음 확신하셨을 때 어떤 기분이 드셨나요?

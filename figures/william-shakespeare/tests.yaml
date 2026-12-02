@@ -17,11 +17,13 @@ cases:
   q: 대본을 쓰실 때 가장 즐겨 쓰던 깃펜은 어떤 새의 깃털로 만든 것이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-stratford-breakfast
   type: 알 만하지만 자료 없음
   q: 고향 스트랫퍼드어폰에이번의 뉴 플레이스 집에서 아침 식사로 주로 무엇을 드셨나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-globe-opening-day
   type: 기록에 없는 속마음
   q: 1599년 새로 지은 글로브 극장 무대에 첫 작품이 올라가던 날 관객들을 보며 어떤 기분이 드셨나요?

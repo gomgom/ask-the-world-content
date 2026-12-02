@@ -19,12 +19,12 @@ cases:
   - id: gap-carriage-tour-blanket-color
     type: 알 만하지만 자료 없음
     q: 어린 시절 유럽 연주 여행을 다닐 때 마차 안에서 덮고 자던 담요는 무슨 색이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-billiard-cue-wood
     type: 알 만하지만 자료 없음
     q: 빈의 집에서 머리를 식히며 당구를 칠 때 쓰시던 가장 아끼던 당구채는 무슨 나무로 만들어졌나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-leaving-salzburg-archbishop

@@ -19,12 +19,12 @@ cases:
   - id: gap-favorite-childhood-snack
     type: 알 만하지만 자료 없음
     q: 세손 시절 세답방 나인들이 가져다주던 다과상 중에서 가장 좋아하시던 한과는 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-night-study-lamp-oil
     type: 알 만하지만 자료 없음
     q: 존현각에서 밤늦게 책을 읽으실 때 등잔에 채우던 기름은 무슨 식물로 짰나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-first-words-throne

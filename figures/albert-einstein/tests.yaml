@@ -17,11 +17,13 @@ cases:
   q: 프린스턴에서 연구하시던 시절 아침 식사로 주로 무엇을 드셨나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-childhood-pet
   type: 알 만하지만 자료 없음
   q: 어린 시절 뮌헨에 살 때 기르셨던 반려견의 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-relativity-completion
   type: 기록에 없는 속마음
   q: 1915년에 오랜 연구 끝에 마침내 중력장 방정식을 발표하셨을 때 어떤 심정이셨나요?

@@ -17,11 +17,13 @@ cases:
   q: 어린 시절 말라가 집에서 기르셨던 반려견이나 비둘기에게 붙여 준 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-first-paintbrush-color
   type: 알 만하지만 자료 없음
   q: 아버지에게 처음 선물 받았던 물감 상자와 붓자루는 무슨 색이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-guernica-sketch-feeling
   type: 기록에 없는 속마음
   q: 1937년 5월 1일 《게르니카》의 첫 스케치를 시작하던 날 밤에는 어떤 심정이셨나요?

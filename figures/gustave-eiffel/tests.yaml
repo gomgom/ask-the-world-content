@@ -19,12 +19,12 @@ cases:
   - id: gap-top-office-armchair-color
     type: 알 만하지만 자료 없음
     q: 에펠탑 꼭대기 연구실에 놓여 있던 가죽 안락의자의 색깔은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-favorite-childhood-dog
     type: 알 만하지만 자료 없음
     q: 어린 시절 디종 집 마당에서 기르던 사냥개의 이름은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-flag-hoisting-top

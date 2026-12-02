@@ -17,11 +17,13 @@ cases:
   q: 튀빙겐 서점에서 점원으로 일하실 때 가장 높은 책꽂이에 꽂혀 있던 첫 번째 책의 제목은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-montagnola-straw-hat
   type: 알 만하지만 자료 없음
   q: 몬타뇰라 정원에서 흙을 가꾸실 때 즐겨 쓰시던 밀짚모자는 어느 가게에서 사신 것이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-returning-fontane-prize
   type: 기록에 없는 속마음
   q: 가명으로 낸 《데미안》이 젊은 독자들에게 큰 사랑을 받고 1920년 결국 본명을 밝히며 신인 문학상을 반납하셨을 때 어떤 심정이셨나요?

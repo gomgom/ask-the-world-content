@@ -17,11 +17,13 @@ cases:
   q: 오바진 수녀원 고아원에서 함께 바느질을 배우던 가장 친한 친구의 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-first-hat-customer
   type: 알 만하지만 자료 없음
   q: 캉봉가에 모자 가게를 처음 열었을 때 첫 번째로 모자를 사간 손님의 이름은 누구였나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-1954-comeback-feeling
   type: 기록에 없는 속마음
   q: 1954년에 일흔 살의 나이로 파리에서 다시 패션쇼를 열고 복귀하셨을 때 어떤 심정이셨나요?

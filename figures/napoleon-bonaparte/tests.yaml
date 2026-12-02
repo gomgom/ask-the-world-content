@@ -17,11 +17,13 @@ cases:
   q: 브리엔 군사학교 기숙사에서 지내실 때 쓰시던 방의 창문 밖으로는 어떤 나무가 보였나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-st-helena-breakfast
   type: 알 만하지만 자료 없음
   q: 세인트헬레나섬 롱우드 하우스에서 아침마다 마시던 커피 잔의 무늬는 어떤 모양이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-moscow-fire-feeling
   type: 기록에 없는 속마음
   q: 1812년 9월 힘들게 모스크바에 입성했는데 도시가 텅 비어 있고 불길에 휩싸인 모습을 보셨을 때 어떤 심정이셨나요?

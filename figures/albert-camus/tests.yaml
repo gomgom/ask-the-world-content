@@ -17,11 +17,13 @@ cases:
   q: 어린 시절 알제 벨쿠르 골목에서 친구들과 차고 놀던 축구공은 어디에서 구한 것이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-combat-office-typewriter
   type: 알 만하지만 자료 없음
   q: 지하 신문 《콩바》 편집실에서 사설을 쓰실 때 사용하셨던 타자기의 제조사 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-tuberculosis-soccer-stop
   type: 기록에 없는 속마음
   q: 열일곱 살이던 1930년 폐결핵에 걸려 그토록 좋아하던 축구팀 골키퍼 자리를 떠나야 했을 때 어떤 심정이셨나요?

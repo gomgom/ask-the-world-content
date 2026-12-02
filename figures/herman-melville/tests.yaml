@@ -17,11 +17,13 @@ cases:
   q: 포경선 아쿠쉬네트호 선실에서 쓰셨던 그물침대(해먹)는 배의 몇 번째 기둥 옆에 걸려 있었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-arrowhead-desk-ink
   type: 알 만하지만 자료 없음
   q: 피츠필드의 애로헤드 농장에서 《모비 딕》을 쓰실 때 사용하신 잉크병은 어떤 모양이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-harper-fire-feeling
   type: 기록에 없는 속마음
   q: 1853년 출판사 창고에 불이 나서 《모비 딕》의 남은 책들이 대부분 불타 버렸다는 소식을 들으셨을 때 어떤 심정이셨나요?

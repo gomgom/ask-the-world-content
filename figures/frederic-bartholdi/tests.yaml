@@ -19,12 +19,12 @@ cases:
   - id: gap-first-copper-hammer
     type: 알 만하지만 자료 없음
     q: 파리 작업장에서 구리판을 처음 두드릴 때 쓰셨던 나무 망치의 손잡이 색깔은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-paris-unveiling-lunch
     type: 알 만하지만 자료 없음
     q: 1884년 파리에서 완성 기념식을 마치고 미국 대사와 함께 드신 점심 메뉴는 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-bedloes-island-first-sight

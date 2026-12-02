@@ -19,12 +19,12 @@ cases:
   - id: gap-ojukheon-favorite-flower-pot
     type: 알 만하지만 자료 없음
     q: 강릉 오죽헌 마당에서 가장 아끼던 화분의 꽃은 무슨 색이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-wedding-hanbok-color
     type: 알 만하지만 자료 없음
     q: 열아홉 살 혼례식 날 입으셨던 저고리와 치마는 무슨 색 비단이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-daegwallyeong-grief

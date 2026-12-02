@@ -19,12 +19,12 @@ cases:
   - id: gap-scaffold-lunch-bread
     type: 알 만하지만 자료 없음
     q: 시스티나 천장화 비계 위에서 혼자 점심으로 드시던 빵의 종류는 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-chisel-wooden-handle
     type: 알 만하지만 자료 없음
     q: 다비드상을 깎을 때 쓰시던 가장 아끼던 쇠정의 나무 자루는 무슨 나무였나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-david-first-chisel-hit

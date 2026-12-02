@@ -33,12 +33,12 @@ cases:
   - id: gap-favorite-childhood-toy
     type: 알 만하지만 자료 없음
     q: 어릴 때 가장 좋아하던 장난감은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-meals-taste
     type: 알 만하지만 자료 없음
     q: 수라상에 오르던 반찬 중에서 어떤 음식을 제일 좋아하셨나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-hangeul-first-night

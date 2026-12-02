@@ -17,11 +17,13 @@ cases:
   q: 클린의 집에서 아침 산책을 나가시기 전에 즐겨 마시던 차의 찻잎 종류는 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-first-baton-wood
   type: 알 만하지만 자료 없음
   q: 1891년 뉴욕 카네기 홀 개관 연주회에서 사용하셨던 지휘봉은 어떤 나무로 만들어졌나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-rubinstein-criticism-feeling
   type: 기록에 없는 속마음
   q: 1874년 말 《피아노 협주곡 제1번》을 니콜라이 루빈시테인에게 처음 들려주었다가 혹평을 들으셨을 때 마음속으로 어떤 심정이셨나요?

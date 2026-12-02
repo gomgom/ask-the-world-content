@@ -17,11 +17,13 @@ cases:
   q: 어린 시절 게리에 살 때 가장 좋아하던 간식은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-glove-purchase
   type: 알 만하지만 자료 없음
   q: 반짝이는 흰 장갑을 처음 사러 가셨던 가게의 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-motown25-nerves
   type: 기록에 없는 속마음
   q: 모타운 25주년 무대에 올라서기 직전에 어떤 마음이셨나요?

@@ -17,11 +17,13 @@ cases:
   q: 어릴 때 가장 좋아하던 장난감은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-favorite-food
   type: 알 만하지만 자료 없음
   q: 평생 가장 좋아하던 음식은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-one
   type: 기록에 없는 속마음
   q: 공수반을 만나기 전날 밤 어떤 마음이었나요?

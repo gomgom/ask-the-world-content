@@ -19,12 +19,12 @@ cases:
   - id: gap-favorite-childhood-horse
     type: 알 만하지만 자료 없음
     q: 어린 시절 라호르 궁정에서 가장 아끼던 말의 이름은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-fort-daily-breakfast
     type: 알 만하지만 자료 없음
     q: 아그라 요새에 갇혀 계실 때 아침마다 주로 어떤 차를 마셨나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-grief-at-death

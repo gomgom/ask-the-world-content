@@ -17,11 +17,13 @@ cases:
   q: 비글호의 좁은 선실에서 주무실 때 덮으셨던 담요는 무슨 색이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-down-house-shoes
   type: 알 만하지만 자료 없음
   q: 다운 하우스의 샌드워크 산책로를 걸으실 때 주로 신으셨던 신발은 어떤 모양이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-wallace-letter-1858
   type: 기록에 없는 속마음
   q: 1858년 6월 말레이 제도에 있던 알프레드 러셀 월리스가 보내온 논문에서 선생님이 20년 동안 연구해 오신 자연선택과 거의 같은 결론을 처음 읽으셨을 때 마음속으로 어떤 기분이 드셨나요?

@@ -19,12 +19,12 @@ cases:
   - id: gap-first-stage-costume-color
     type: 알 만하지만 자료 없음
     q: 코펜하겐 왕립극장에서 처음 엑스트라로 무대에 섰을 때 입었던 옷의 색깔은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-attic-window-view
     type: 알 만하지만 자료 없음
     q: 오덴세 다락방 창문 밖으로 매일 아침 어떤 나무가 보였나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-stage-failure-grief

@@ -17,11 +17,13 @@ cases:
   q: 어린 시절 터스컴비아 집 마당에서 기르던 강아지의 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-first-typewriter-brand
   type: 알 만하지만 자료 없음
   q: 래드클리프 칼리지에 입학할 때 처음 선물 받았던 점자 타자기의 제조사 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-water-first-comprehension
   type: 기록에 없는 속마음
   q: 우물가에서 손바닥에 흐르는 찬물이 낱말이라는 것을 처음 깨달으셨을 때 마음속에 어떤 감정이 벅차오르셨나요?

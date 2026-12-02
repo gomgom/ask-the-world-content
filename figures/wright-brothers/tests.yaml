@@ -17,11 +17,13 @@ cases:
   q: 킬데블힐스 모래언덕 막사에서 지내실 때 아침 식사로 구워 먹던 통조림의 상표는 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-bicycle-shop-paint
   type: 알 만하지만 자료 없음
   q: 데이턴 자전거 공방의 간판 글씨는 무슨 색 페인트로 칠해져 있었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-first-12seconds-feeling
   type: 기록에 없는 속마음
   q: 1903년 12월 17일 오전 플라이어 1호에 엎드려 이륙 레일을 떠나 공중에 떠오르던 그 12초 동안 어떤 심정이셨나요?

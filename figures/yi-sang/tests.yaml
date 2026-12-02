@@ -17,11 +17,13 @@ cases:
   q: 종로 다방 제비에서 손님들에게 커피를 내놓을 때 쓰셨던 커피잔의 색깔은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-first-drawing-notebook
   type: 알 만하지만 자료 없음
   q: 경성고등공업학교 시절 제도 도면을 연습하던 첫 연습장의 표지 그림은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-ogamdo-protest-pain
   type: 기록에 없는 속마음
   q: 시 〈오감도〉가 신문에 실린 뒤 독자들의 거센 항의로 연재를 중단해야 했을 때 마음속으로 얼마나 괴로우셨나요?

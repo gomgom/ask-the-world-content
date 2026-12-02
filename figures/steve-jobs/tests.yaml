@@ -17,11 +17,13 @@ cases:
   q: 차고에서 애플 I 컴퓨터를 조립할 때 쓰셨던 나사 조이는 드라이버의 상표는 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-first-calligraphy-pen
   type: 알 만하지만 자료 없음
   q: 리드 칼리지에서 서체 수업을 들을 때 처음 손에 쥐셨던 캘리그래피 펜촉의 규격은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-apple-firing-despair
   type: 기록에 없는 속마음
   q: 1985년에 자신이 세운 애플에서 쫓겨나셨을 때 처음 며칠 동안 어떤 마음이셨나요?

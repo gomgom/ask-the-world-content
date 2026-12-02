@@ -17,11 +17,13 @@ cases:
   q: 의주 유배지에서 『동의보감』 원고를 쓰실 때 사용하셨던 벼루는 어떤 돌로 만든 것이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-childhood-first-herb
   type: 알 만하지만 자료 없음
   q: 어릴 적 처음 의학을 공부하실 때 산에서 맨 처음으로 직접 캐 보셨던 약초는 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-exile-writing-donguibogam
   type: 기록에 없는 속마음
   q: 1608년 선조 임금이 세상을 떠나신 뒤 의주로 유배되어 외롭게 지내시면서도 『동의보감』 원고를 계속 쓰실 때 마음속으로 어떤 생각이 드셨나요?

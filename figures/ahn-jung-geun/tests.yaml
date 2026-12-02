@@ -33,12 +33,12 @@ cases:
   - id: gap-favorite-childhood-friend
     type: 알 만하지만 자료 없음
     q: 어릴 때 가장 친했던 동네 친구 이름은 누구였나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-cell-tea
     type: 알 만하지만 자료 없음
     q: 뤼순 감옥에서 드시던 따뜻한 차는 어떤 맛이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-harbin-platform-heart

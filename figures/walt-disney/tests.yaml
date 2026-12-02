@@ -17,11 +17,13 @@ cases:
   q: 어린 시절 마설린 농장에서 동물을 그리실 때 가장 처음 쓰셨던 연필의 상표는 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-park-bench-color
   type: 알 만하지만 자료 없음
   q: 두 딸이 회전목마를 타는 모습을 지켜보며 앉아 계셨던 유원지 벤치는 무슨 색 페인트로 칠해져 있었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-snow-white-premiere-night
   type: 기록에 없는 속마음
   q: 1937년 12월 《백설공주와 일곱 난쟁이》 첫 상영회에서 관객들이 그림 속 난쟁이들을 보며 진짜 배우를 보듯 웃고 눈물 흘리는 모습을 보셨을 때 어떤 심정이셨나요?

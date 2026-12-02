@@ -17,11 +17,13 @@ cases:
   q: 만하임 작업장에서 밤늦게까지 가스 엔진을 만들 때 저녁 식사로 주로 어떤 음식을 드셨나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-karlsruhe-favorite-book
   type: 알 만하지만 자료 없음
   q: 카를스루에 공과대학에 다니실 때 가방에 넣고 다니며 가장 아끼셨던 공책의 표지 색깔은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-1879-engine-night
   type: 기록에 없는 속마음
   q: 1879년 그믐날 밤에 2행정 가스 엔진이 처음으로 힘차게 돌아가는 소리를 들으셨을 때 어떤 심정이셨나요?

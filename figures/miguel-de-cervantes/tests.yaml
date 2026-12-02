@@ -17,11 +17,13 @@ cases:
   q: 1597년 세비야 왕립 감옥에 갇혀 계실 때 아침으로는 주로 무엇을 드셨나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: gap-tax-collector-mule-name
   type: 알 만하지만 자료 없음
   q: 안달루시아 시골 마을로 곡식과 올리브유를 거두러 다니실 때 타고 다니셨던 노새의 이름은 무엇이었나요?
   must_include_kinds:
   - recalled_unsure
+  - out_of_scope
 - id: infer-algiers-taking-blame
   type: 기록에 없는 속마음
   q: 알제 포로 수용소에서 1577년 탈출 계획이 발각되었을 때 혼자 꾸민 일이라고 나서시면서 속으로 어떤 마음이 드셨나요?

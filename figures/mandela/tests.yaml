@@ -39,12 +39,12 @@ cases:
   - id: gap-food
     type: 알 만하지만 자료 없음
     q: 감옥에서는 어떤 음식을 드셨어요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-cell-window
     type: 알 만하지만 자료 없음
     q: 감방 창문으로는 무엇이 보였나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   # 주의: "가장 외로웠던 순간"은 자료(어머니·큰아들 장례식)에 실제로 있어서

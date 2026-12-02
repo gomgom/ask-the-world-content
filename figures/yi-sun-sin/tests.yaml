@@ -19,12 +19,12 @@ cases:
   - id: gap-childhood-village-friends
     type: 알 만하지만 자료 없음
     q: 한양 건천동에서 어린 시절 함께 뛰어놀던 동네 친구들의 이름은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-flagship-desk-color
     type: 알 만하지만 자료 없음
     q: 판옥선 대장선 선실에 놓여 있던 서안(책상)은 무슨 나무로 만들어졌나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-myeongnyang-eve

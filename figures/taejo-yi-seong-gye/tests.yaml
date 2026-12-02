@@ -19,12 +19,12 @@ cases:
   - id: gap-first-hunting-falcon
     type: 알 만하지만 자료 없음
     q: 젊은 시절 동북면 사냥터에서 날리던 가장 아끼던 매의 깃털 색깔은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-wihwado-island-tent-color
     type: 알 만하지만 자료 없음
     q: 위화도에 머무실 때 지휘소 군막의 깃발 끈은 무슨 색 비단이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-turning-horse-wihwado

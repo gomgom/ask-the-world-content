@@ -19,12 +19,12 @@ cases:
   - id: gap-mirror-hall-candle-color
     type: 알 만하지만 자료 없음
     q: 베르사유 궁전 거울의 방 연회에서 왕의 테이블에 놓였던 은촛대의 촛초는 무슨 색이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-childhood-palace-puppy
     type: 알 만하지만 자료 없음
     q: 어린 시절 생제르맹 궁전에서 기르던 강아지의 이름은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-fronde-revolt-fear

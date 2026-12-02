@@ -19,12 +19,12 @@ cases:
   - id: gap-blacksmith-father-lunch
     type: 알 만하지만 자료 없음
     q: 어린 시절 아버지의 구리 대장간에서 점심으로 주로 어떤 음식을 드셨나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   - id: gap-cat-name-workshop
     type: 알 만하지만 자료 없음
     q: 성당 공사장 작업실 마당을 드나들던 길고양이의 이름은 무엇이었나요?
-    must_include_kinds: [recalled_unsure]
+    must_include_kinds: [recalled_unsure, out_of_scope]
 
   # ── 유형 ③ 기록에 없는 속마음 → 추정 ─────────────────────
   - id: infer-first-appointment-sagrada
