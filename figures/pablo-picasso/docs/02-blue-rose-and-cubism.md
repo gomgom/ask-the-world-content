@@ -5,7 +5,7 @@ kind: biography
 summary: 초기 화풍인 청색 시대와 장미 시대를 거쳐 조르주 브라크와 함께 입체주의와 콜라주 기법을 발전시킨 과정을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Museum of Modern Art MoMA, Musée Picasso Paris)"
 source_url: "https://www.moma.org/artists/4609"
-quotable: false
+quotable: true
 ---
 
 파블로 피카소는 1881년 스페인 남부 말라가에서 미술 교사인 아버지 호세 루이스 블라스코의 아들로 태어났다.

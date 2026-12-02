@@ -5,7 +5,7 @@ kind: biography
 summary: 1804년 프랑스 민법전(나폴레옹 법전) 편찬의 의의와 한계, 프랑스 중앙은행 설립, 중등 공교육 기관 리세와 레지옹 도뇌르 훈장 제정을 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Napoleonic Code')"
 source_url: "https://www.britannica.com/topic/Napoleonic-Code"
-quotable: false
+quotable: true
 ---
 
 제1통령이 된 나폴레옹 보나파르트는 1800년부터 프랑스의 법과 행정, 교육, 금융 제도를 새롭게 정비했다.

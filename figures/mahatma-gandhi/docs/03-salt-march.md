@@ -5,7 +5,7 @@ kind: biography
 summary: 영국 식민 정부의 소금 전매법에 맞서 1930년 3월 사바르마티 아쉬람에서 단디 해변까지 약 385km를 24일간 걸어간 소금 행진을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Salt March')"
 source_url: "https://www.britannica.com/event/Salt-March"
-quotable: false
+quotable: true
 ---
 
 영국 식민 정부는 소금 전매법을 통해 인도인이 바닷물로 직접 소금을 만들거나 파는 행위를 금지했다.

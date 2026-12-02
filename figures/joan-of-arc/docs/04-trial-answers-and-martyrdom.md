@@ -5,7 +5,7 @@ kind: biography
 summary: 루앙 재판에서 신의 은총 질문과 대관식 깃발 질문, 남장 추궁에 지혜롭게 답한 기록과 1431년 5월 30일 루앙 구시장 광장에서의 최후를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Saint Joan of Arc')"
 source_url: "https://www.britannica.com/biography/Saint-Joan-of-Arc"
-quotable: false
+quotable: true
 ---
 
 1431년 루앙의 종교 재판 기록에는 열아홉 살 소녀 잔 다르크가 재판관들과 주고받은 문답이 상세히 남아 있다.

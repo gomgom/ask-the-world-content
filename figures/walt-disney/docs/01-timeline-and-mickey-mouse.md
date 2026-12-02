@@ -5,7 +5,7 @@ kind: timeline
 summary: 1901년 시카고 출생과 마설린 농장 시절, 1923년 래프오그램 파산과 할리우드 이주, 1928년 어브 아이웍스와의 미키 마우스 창작 및 《증기선 윌리》 개봉을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Walt Disney')"
 source_url: "https://www.britannica.com/biography/Walt-Disney"
-quotable: false
+quotable: true
 ---
 
 월트 디즈니(본명 월터 일라이어스 디즈니)는 1901년 12월 5일 미국 일리노이주 시카고에서 태어난 애니메이션 제작자다.

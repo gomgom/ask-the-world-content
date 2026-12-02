@@ -5,7 +5,7 @@ kind: timeline
 summary: 1732년 로라우 출생부터 에스테르하지 궁정악장 재직, 교향곡 형식 완성, 런던 연주회와 천지창조, 1809년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (에스테르하지 재단 하이든 자료)"
 source_url: "https://esterhazy.at/joseph-haydn/joseph-haydns-werdegang/joseph-haydn"
-quotable: false
+quotable: true
 ---
 
 1732년 3월 31일 오스트리아 로라우에서 수레바퀴 제작공 마티아스 하이든의 아들로 태어났다.

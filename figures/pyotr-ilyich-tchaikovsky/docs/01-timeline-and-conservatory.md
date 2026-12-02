@@ -5,7 +5,7 @@ kind: timeline
 summary: 1840년 보트킨스크 출생부터 법률학교 졸업과 법무성 근무, 1862년 상트페테르부르크 음악원 입학, 1891년 카네기 홀 지휘와 1893년 사망까지를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Pyotr Ilyich Tchaikovsky')"
 source_url: "https://www.britannica.com/biography/Pyotr-Ilyich-Tchaikovsky"
-quotable: false
+quotable: true
 ---
 
 차이콥스키(본명 표트르 일리치 차이콥스키)는 1840년 5월 7일(구력 4월 25일) 러시아 우랄 지역 인근의 보트킨스크에서 태어난 낭만주의 작곡가다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 샤 자한의 즉위 과정과 제국 확장, 수도 이전 및 문화 예술 진흥 정책.
 source: "AI 초안 — 교사 검토 전 (EBSCO Research Starters 및 브리태니커)"
 source_url: "https://www.britannica.com/biography/Shah-Jahan"
-quotable: false
+quotable: true
 ---
 
 샤 자한의 본명은 쿠람이었으며 어려서부터 총명하고 결단력이 있어 조부인 악바르 대제의 깊은 총애를 받았다.

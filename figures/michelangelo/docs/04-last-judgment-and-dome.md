@@ -5,7 +5,7 @@ kind: biography
 summary: 만년의 걸작 벽화 《최후의 심판》 논란과 성 베드로 대성당 돔 건축, 88세의 영원한 안식.
 source: "AI 초안 — 교사 검토 전 (바티칸 박물관 시스티나 성당 해설)"
 source_url: "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina.html"
-quotable: false
+quotable: true
 ---
 
 1534년 미켈란젤로는 예순 살의 나이에 교황 클레멘스 7세의 부름을 받고 다시 시스티나 성당으로 돌아왔다.

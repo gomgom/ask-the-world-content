@@ -5,7 +5,7 @@ kind: biography
 summary: 사바르마티 아쉬람 설립, 사티아그라하의 의미, 농민·노동자 권익 운동과 손물레(차르카)로 무명실을 잣는 카디 운동을 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Mahatma Gandhi', 'Satyagraha')"
 source_url: "https://www.britannica.com/topic/satyagraha-philosophy"
-quotable: false
+quotable: true
 ---
 
 1915년 인도로 돌아온 마하트마 간디는 1915년 5월 25일 아마다바드의 코치라브에 아쉬람(공동체 수련원)을 세웠다.

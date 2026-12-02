@@ -5,7 +5,7 @@ kind: event
 summary: 황후 뭄타즈 마할을 위한 타지마할 건립 과정과 건축가 우스타드 아마드 라호리 및 장인들의 협업.
 source: "AI 초안 — 교사 검토 전 (유네스코 세계유산 센터 자료)"
 source_url: "https://whc.unesco.org/en/list/252"
-quotable: false
+quotable: true
 ---
 
 1612년 샤 자한은 귀족 가문 출신의 아르주만드 바누 베굼과 혼인했다.

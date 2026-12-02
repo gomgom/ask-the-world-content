@@ -5,7 +5,7 @@ kind: biography
 summary: 스토아 철학을 연마한 청년기, 루키우스 베루스와의 공동 통치, 수백만 명의 목숨을 앗아간 안토니누스 역병의 비극을 극복하려 한 과정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (《황제 열전》 마르쿠스 아우렐리우스 편 영역본, LacusCurtius)"
 source_url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius/1*.html"
-quotable: false
+quotable: true
 ---
 
 마르쿠스 아우렐리우스는 어린 시절부터 총명하고 정직하여 하드리아누스 황제의 깊은 총애를 받았다. 그는 선제들의 양자로 입적되어 황제 수업을 받으면서도 화려한 귀족 생활에 물들지 않았다. 그는 거친 털옷을 입고 바닥에서 잠을 자며 스토아학파의 철학자들로부터 엄격한 이성과 절제의 미덕을 배웠다.

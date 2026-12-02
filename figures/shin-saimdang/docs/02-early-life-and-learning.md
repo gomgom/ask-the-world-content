@@ -5,7 +5,7 @@ kind: biography
 summary: 강릉 오죽헌의 열린 가풍 속에서 유교 경전과 문학, 예술을 익힌 어린 시절.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '신사임당', 율곡전서 선비행장)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0033037"
-quotable: false
+quotable: true
 ---
 
 신사임당의 본관은 평산이며 아버지는 학문이 높은 신명화 진사였고 어머니는 용인 이씨 부인이었다.

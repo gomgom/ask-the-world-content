@@ -5,7 +5,7 @@ kind: biography
 summary: 고향 스트랫퍼드어폰에이번에서의 성장 과정과 런던 궁내부 대신 극단 및 글로브 극장의 공연 문화를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Shakespeare Birthplace Trust, Folger Shakespeare Library)"
 source_url: "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/william-shakespeare-biography/"
-quotable: false
+quotable: true
 ---
 
 윌리엄 셰익스피어는 1564년 잉글랜드 중부의 시장 도시 스트랫퍼드어폰에이번에서 태어났다.

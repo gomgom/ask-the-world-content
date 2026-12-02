@@ -5,7 +5,7 @@ kind: biography
 summary: 3색 테크니컬러 단편 《꽃과 나무》(1932), 멀티플레인 카메라 개발(1937), 미국 최초 장편 컬러 애니메이션 《백설공주와 일곱 난쟁이》(1937)의 제작 과정을 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Snow White and the Seven Dwarfs')"
 source_url: "https://www.britannica.com/topic/Snow-White-and-the-Seven-Dwarfs-film-1937"
-quotable: false
+quotable: true
 ---
 
 월트 디즈니는 미키 마우스의 성공에 안주하지 않고 1929년부터 단편 시리즈 『실리 심포니』(Silly Symphonies)를 제작했다.

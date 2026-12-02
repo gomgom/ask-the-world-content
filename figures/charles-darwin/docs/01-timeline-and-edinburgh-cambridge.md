@@ -5,7 +5,7 @@ kind: timeline
 summary: 1809년 영국 슈루즈베리 출생부터 에든버러 대학교 의학 중퇴, 케임브리지 대학교 졸업과 박물학 탐구까지의 과정을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Charles Darwin')"
 source_url: "https://www.britannica.com/biography/Charles-Darwin"
-quotable: false
+quotable: true
 ---
 
 찰스 다윈(본명 찰스 로버트 다윈)은 1809년 2월 12일 영국 슈루즈베리에서 태어난 박물학자이자 생물학자다.

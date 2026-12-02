@@ -5,7 +5,7 @@ kind: timeline
 summary: 1834년 알자스 출생부터 벨포르의 사자 완성, 자유의 여신상 제작 및 1904년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (미국 국립공원관리청 바르톨디 전기)"
 source_url: "https://www.nps.gov/stli/learn/historyculture/frederic-auguste-bartholdi.htm"
-quotable: false
+quotable: true
 ---
 
 1834년 8월 2일 프랑스 알자스 지방의 콜마르에서 유복한 가문의 막내아들로 태어났다.

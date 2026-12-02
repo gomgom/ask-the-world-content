@@ -5,7 +5,7 @@ kind: biography
 summary: "그래도 지구는 돈다 전승의 진위, 아르체트리 가택 연금과 딸 마리아 첼레스테와의 교류, 1638년 《두 새로운 과학에 관한 담론》 출간과 1642년 사망을 정리합니다."
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Galileo')"
 source_url: "https://www.britannica.com/biography/Galileo"
-quotable: false
+quotable: true
 ---
 
 1633년 종교 재판 뒤 갈릴레오 갈릴레이가 재판정을 나오며 그래도 지구는 돈다(Eppur si muove)라고 중얼거렸다는 일화가 알려져 있다.

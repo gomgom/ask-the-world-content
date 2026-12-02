@@ -5,7 +5,7 @@ kind: biography
 summary: 《황야의 이리》(1927), 《나르치스와 골드문트》(1930), 나치 망명 작가 지원, 1943년 대작 《유리알 유희》 완성과 1946년 노벨 문학상 수상, 1962년 별세를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (NobelPrize.org, Encyclopaedia Britannica 'The Glass Bead Game')"
 source_url: "https://www.britannica.com/topic/The-Glass-Bead-Game"
-quotable: false
+quotable: true
 ---
 
 헤르만 헤세는 1927년 중년 지식인 하리 할러의 내면을 다룬 소설 『황야의 이리』(Der Steppenwolf)를 발표했다.

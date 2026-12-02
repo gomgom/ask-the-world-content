@@ -5,7 +5,7 @@ kind: biography
 summary: 알제리 전쟁 민간인 휴전 호소, 1956년 《전락》, 1957년 노벨 문학상 수상 직후 루이 제르맹 선생님께 보낸 감사 편지, 유작 《최초의 인간》과 1960년 별세를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (NobelPrize.org, Encyclopaedia Britannica)"
 source_url: "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
-quotable: false
+quotable: true
 ---
 
 1954년 알제리 독립 전쟁이 발발해 프랑스군과 알제리 민족해방전선(FLN) 사이에 유혈 충돌이 격화되었다.

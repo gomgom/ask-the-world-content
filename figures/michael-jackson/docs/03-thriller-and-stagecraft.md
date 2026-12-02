@@ -5,7 +5,7 @@ kind: biography
 summary: 《Off the Wall》과 《Thriller》 앨범의 역사적 성공, 모타운 25주년 문워크의 탄생, 1984년 그래미 8관왕을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Grammy.com, Recording Industry Association of America)"
 source_url: "https://www.grammy.com/awards/26th-annual-grammy-awards"
-quotable: false
+quotable: true
 ---
 
 1979년 마이클 잭슨은 전설적인 음악 프로듀서 퀸시 존스와 손을 잡고 성인 솔로 아티스트로서 첫 앨범 《Off the Wall》을 발표했다. 〈Don't Stop 'Til You Get Enough〉와 〈Rock with You〉가 빌보드 1위에 오르며 잭슨은 디스코와 솔, 팝을 아우르는 독자적인 음악 세계를 증명했다.

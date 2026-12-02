@@ -5,7 +5,7 @@ kind: timeline
 summary: 1240년대 출생으로 추정되는 시기부터 피렌체 대성당 설계까지의 기록과 귀속의 한계.
 source: "AI 초안 — 교사 검토 전 (워싱턴앤드리대 'Florence As It Was' 인물 항목)"
 source_url: "https://florenceasitwas.wlu.edu/people/arnolfo-di-cambio"
-quotable: false
+quotable: true
 ---
 
 1240년경 또는 1245년경 이탈리아 토스카나 콜레 디 발델사에서 태어났다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 1609년 굴절 망원경 제작과 천체 관측, 달 표면의 산과 분화구·은하수의 별들·목성의 네 위성 발견 및 1610년 《시데레우스 눈치우스》 출간을 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Sidereus Nuncius')"
 source_url: "https://www.britannica.com/topic/Sidereus-Nuncius"
-quotable: false
+quotable: true
 ---
 
 파두아에 머물던 갈릴레오 갈릴레이는 1609년 여름 네덜란드에서 멀리 있는 물체를 확대해 보는 기구가 발명되었다는 소식을 들었다.

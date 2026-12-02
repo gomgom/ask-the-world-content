@@ -5,7 +5,7 @@ kind: biography
 summary: 대관령을 넘으며 지은 사친시와 자녀 교육, 그리고 예술가로서의 역사적 재평가.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '신사임당', 율곡전서 선비행장)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0033037"
-quotable: false
+quotable: true
 ---
 
 열아홉 살에 이원수와 혼인한 신사임당은 아들 이선, 이이, 이우와 딸 이매창 등 4남 3녀를 두었다.

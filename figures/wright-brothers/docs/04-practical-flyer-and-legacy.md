@@ -5,7 +5,7 @@ kind: biography
 summary: 1905년 실용 비행기 플라이어 3호 완성, 1908년 유럽·미국 공개 시범 비행, 1912년 윌버의 별세와 오빌의 NACA 자문 활동 및 1948년 별세를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Wright brothers')"
 source_url: "https://www.britannica.com/biography/Wright-brothers"
-quotable: false
+quotable: true
 ---
 
 라이트 형제는 1904년 고향 데이턴 인근의 목초지인 허프먼 초원(Huffman Prairie)으로 시험장을 옮겨 비행기를 개량했다.

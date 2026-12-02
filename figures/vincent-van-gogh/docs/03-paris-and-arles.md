@@ -5,7 +5,7 @@ kind: event
 summary: 파리에서 겪은 화풍의 극적인 변화와 남프랑스 아를에서의 예술적 도전 및 고갱과의 만남.
 source: "AI 초안 — 교사 검토 전 (메트로폴리탄 미술관 및 반 고흐 미술관 연구 자료)"
 source_url: "https://www.metmuseum.org/essays/vincent-van-gogh-1853-1890"
-quotable: false
+quotable: true
 ---
 
 1886년 2월 빈센트는 프랑스 파리로 가서 미술상으로 일하던 동생 테오의 아파트에 함께 살았다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 차고에서의 애플 창업, 매킨토시와 픽사의 도전, 아이폰으로 촉발된 디지털 혁명까지 전 생애를 정리합니다.
 source: "AI 초안 — 교사 검토 전 (Encyclopaedia Britannica, Computer History Museum)"
 source_url: "https://www.britannica.com/biography/Steve-Jobs"
-quotable: false
+quotable: true
 ---
 
 - 1955년 2월 24일: 미국 캘리포니아주 샌프란시스코에서 태어나, 폴 잡스와 클라라 잡스 부부에게 입양되어 실리콘밸리에서 자랐다.

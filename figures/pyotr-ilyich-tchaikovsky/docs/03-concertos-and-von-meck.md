@@ -5,7 +5,7 @@ kind: biography
 summary: 《피아노 협주곡 제1번》과 《바이올린 협주곡》 초연 일화, 나데주다 폰 메크 부인과의 14년간 서신 교류와 후원, 《1812년 서곡》 등을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Pyotr Ilyich Tchaikovsky')"
 source_url: "https://www.britannica.com/biography/Pyotr-Ilyich-Tchaikovsky"
-quotable: false
+quotable: true
 ---
 
 차이콥스키는 서유럽의 고전적인 화성·관현악 기법에 러시아의 서정적인 정서를 결합했다.

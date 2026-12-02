@@ -5,7 +5,7 @@ kind: biography
 summary: 낭트 칙령 폐지로 인한 경제적 타격, 끝없는 대외 전쟁과 백성들의 고통, 그리고 말년.
 source: "AI 초안 — 교사 검토 전 (프랑스 개신교 박물관 '낭트 칙령 폐지와 그 결과')"
 source_url: "https://museeprotestant.org/en/parcours/the-revocation-of-the-edict-of-nantes-and-its-consequences-1685-1700/"
-quotable: false
+quotable: true
 ---
 
 루이 14세의 절대 권력 이면에는 심각한 정책적 과오와 백성들의 눈물이 깊게 드리워져 있었다.

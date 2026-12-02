@@ -5,7 +5,7 @@ kind: timeline
 summary: 1853년 네덜란드 출생부터 1890년 오베르에서 사망할 때까지의 주요 생애 기록.
 source: "AI 초안 — 교사 검토 전 (반 고흐 미술관 연표 바탕)"
 source_url: "https://www.vangoghmuseum.nl/en/art-and-stories/art/vincent-van-gogh"
-quotable: false
+quotable: true
 ---
 
 1853년 3월 30일 네덜란드 남부 브라반트의 쥔던트에서 태어났다.

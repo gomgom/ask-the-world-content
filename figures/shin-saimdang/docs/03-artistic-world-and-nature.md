@@ -5,7 +5,7 @@ kind: event
 summary: 주변의 작은 자연을 따뜻한 관찰로 담아낸 초충도와 산수화, 그리고 서예 예술.
 source: "AI 초안 — 교사 검토 전 (국립중앙박물관 및 오죽헌시립박물관)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0033040"
-quotable: false
+quotable: true
 ---
 
 신사임당은 당시 남성 사대부 화가들이 주로 그리던 관념적인 산수화에만 머물지 않았다.

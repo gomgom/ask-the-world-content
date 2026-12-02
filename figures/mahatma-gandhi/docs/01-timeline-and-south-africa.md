@@ -5,7 +5,7 @@ kind: timeline
 summary: 1869년 포르반다르 출생부터 런던 법학 유학, 1893년 남아프리카 피터마리츠버그 역 사건과 사티아그라하 운동의 시작, 1915년 인도 귀국까지를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Mahatma Gandhi')"
 source_url: "https://www.britannica.com/biography/Mahatma-Gandhi"
-quotable: false
+quotable: true
 ---
 
 마하트마 간디(본명 모한다스 카람찬드 간디)는 1869년 10월 2일 인도 서부 구자라트 지역의 해안 도시 포르반다르에서 태어났다.

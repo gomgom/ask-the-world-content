@@ -5,7 +5,7 @@ kind: timeline
 summary: 1913년 알제리 출생과 아버지의 전사, 어머니 밑에서의 성장, 초등학교 은사 루이 제르맹의 지도, 축구 골키퍼 활동과 1930년 폐결핵 발병을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (NobelPrize.org, Encyclopaedia Britannica 'Albert Camus')"
 source_url: "https://www.nobelprize.org/prizes/literature/1957/camus/biographical/"
-quotable: false
+quotable: true
 ---
 
 알베르 카뮈는 1913년 11월 7일 프랑스 식민지였던 알제리의 몽도비(현재의 드레안)에서 태어난 프랑스의 작가이자 언론인이다.

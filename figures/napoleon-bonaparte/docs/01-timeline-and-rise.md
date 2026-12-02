@@ -5,7 +5,7 @@ kind: timeline
 summary: 1769년 코르시카섬 출생부터 군사학교 시절, 1793년 툴롱 포위전, 이집트 원정과 로제타석 발견, 1799년 제1통령 취임과 알프스 진군까지를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Napoleon I')"
 source_url: "https://www.britannica.com/biography/Napoleon-I"
-quotable: false
+quotable: true
 ---
 
 나폴레옹 보나파르트는 1769년 8월 15일 지중해의 코르시카섬 아작시오에서 태어난 군인이자 정치가다.

@@ -5,7 +5,7 @@ kind: analysis
 summary: 카이사르 암살 후 안토니우스의 독재에 맞선 필리피카 연설, 살생부와 의연한 최후, 의무론 등 서양 지성사에 남긴 철학적 유산을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (인터넷 철학 백과사전 IEP 'Cicero', 플루타르코스 《키케로전》)"
 source_url: "https://iep.utm.edu/cicero-roman-philosopher/"
-quotable: false
+quotable: true
 ---
 
 기원전 44년 3월 15일, 종신 독재관에 오른 율리우스 카이사르가 원로원에서 암살당했다. 암살 계획을 사전에 알지는 못했지만, 키케로는 이제 공화정의 자유가 되살아날 것이라 기대했다.

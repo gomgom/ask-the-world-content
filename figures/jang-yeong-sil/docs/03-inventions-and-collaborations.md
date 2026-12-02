@@ -5,7 +5,7 @@ kind: event
 summary: 자동 물시계 자격루의 완성과 앙부일구, 혼천의 등 학자·기술자들과의 협업 성과.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '창경궁 자격루', 세종실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0023287"
-quotable: false
+quotable: true
 ---
 
 조선의 이전 물시계는 사람이 곁에 붙어 물의 눈금을 일일이 지켜보다가 징이나 북을 쳐서 시각을 알렸다.

@@ -5,7 +5,7 @@ kind: analysis
 summary: 라이프치히 성 토마스 교회 칸토르로서의 고단한 일상, 매주 쓴 칸타타, 마태 수난곡과 B단조 미사에 깃든 신앙적 헌신을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (라이프치히 바흐 아카이브 연표)"
 source_url: "https://www.bachmuseumleipzig.de/en/neutral/johann-sebastian-bach-%E2%94%80-chronology"
-quotable: false
+quotable: true
 ---
 
 1723년 바흐는 독일의 학문과 상업의 중심지였던 라이프치히의 성 토마스 교회 칸토르(음악 감독 겸 교사)로 부임했다. 칸토르의 직무는 엄청난 중노동이었다. 시내 네 개 교회의 예배 음악을 총괄해야 했고, 성 토마스 학교 학생들에게 라틴어와 음악을 가르치며 성가대를 훈련시켜야 했다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 인디애나주 게리의 작은 집에서 시작하여 잭슨 파이브의 메인 보컬로 세계적인 스타가 된 유년기 음악 여정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Rock and Roll Hall of Fame, Motown Museum Archives)"
 source_url: "https://www.rockhall.com/inductees/jackson-5"
-quotable: false
+quotable: true
 ---
 
 마이클 잭슨은 미국 인디애나주 게리의 잭슨 스트리트 2300번지에 있는 작은 방 두 개짜리 집에서 자랐다. 아버지 조 잭슨은 제철소 크레인 운전사였고 어머니 캐서린 잭슨은 백화점에서 일하며 열 남매를 키웠다. 집안에는 늘 음악이 있었다.

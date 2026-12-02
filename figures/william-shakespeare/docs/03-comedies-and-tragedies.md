@@ -5,7 +5,7 @@ kind: biography
 summary: 《한여름 밤의 꿈》, 《로미오와 줄리엣》, 그리고 4대 비극 등 주요 작품의 특징과 주제를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Folger Shakespeare Library, Encyclopaedia Britannica)"
 source_url: "https://www.britannica.com/biography/William-Shakespeare"
-quotable: false
+quotable: true
 ---
 
 윌리엄 셰익스피어는 약 20여 년 동안 38편 안팎의 희곡을 썼다.

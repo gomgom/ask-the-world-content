@@ -5,7 +5,7 @@ kind: biography
 summary: 자신이 창업한 애플에서 쫓겨난 시련을 딛고, 넥스트와 픽사를 통해 세계적인 3D 애니메이션 신화를 일군 과정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Computer History Museum, Encyclopaedia Britannica)"
 source_url: "https://www.britannica.com/biography/Steve-Jobs"
-quotable: false
+quotable: true
 ---
 
 1985년 스티브 잡스는 인생에서 가장 뼈아픈 시련을 겪었다. 매킨토시의 초기 판매 부진과 고집스러운 경영 방식 때문에 이사회 및 경영진과 심각한 갈등을 빚은 끝에, 서른 살에 맡던 일에서 밀려나 자신이 세운 회사 애플을 떠나게 된 것이다.

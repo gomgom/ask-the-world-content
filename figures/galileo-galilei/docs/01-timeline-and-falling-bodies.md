@@ -5,7 +5,7 @@ kind: timeline
 summary: 1564년 피사 출생부터 피사·파두아 대학교 수학 교수 재직, 진자의 등시성 탐구와 경사면(빗면) 실험을 통한 낙하 운동 법칙 규명을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica, Stanford Encyclopedia of Philosophy)"
 source_url: "https://www.britannica.com/biography/Galileo"
-quotable: false
+quotable: true
 ---
 
 갈릴레오 갈릴레이는 1564년 2월 15일 이탈리아 피사에서 태어난 천문학자·물리학자·수학자다.

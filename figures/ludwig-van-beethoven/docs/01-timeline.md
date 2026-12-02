@@ -5,7 +5,7 @@ kind: timeline
 summary: 1770년 본 출생부터 빈 진출, 청각 장애와 하일리겐슈타트 유서, 교향곡 걸작들과 1827년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (베토벤 하우스 본 및 테이어 전기)"
 source_url: "https://www.beethoven.de/en/beethoven"
-quotable: false
+quotable: true
 ---
 
 1770년 12월 17일 독일 본의 성 레미기우스 성당에서 세례를 받았다(전날인 12월 16일 출생으로 추정).

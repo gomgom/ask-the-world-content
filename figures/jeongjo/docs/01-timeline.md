@@ -5,7 +5,7 @@ kind: timeline
 summary: 1752년 출생부터 즉위, 규장각 설립, 신해통공, 수원 화성 축조와 1800년 승하까지의 기록.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '정조', 조선왕조실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0050867"
-quotable: false
+quotable: true
 ---
 
 1752년 10월 28일(음력 9월 22일) 창경궁 경춘전에서 영조의 손자이자 사도세자의 아들로 태어났다.

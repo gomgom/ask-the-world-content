@@ -5,7 +5,7 @@ kind: analysis
 summary: 후대 묵가 학자들이 빛과 힘 등을 탐구한 기록을 묵자 개인의 업적과 구분합니다.
 source: "AI 초안 — 교사 검토 전 (Stanford Encyclopedia of Philosophy, Mohist Canons)"
 source_url: "https://plato.stanford.edu/entries/mohist-canons/"
-quotable: false
+quotable: true
 ---
 
 《묵자》의 일부 장에는 빛, 기하, 힘과 같은 주제에 관한 짧은 글이 있다. 이 부분은 대체로 묵자 본인이 살던 때보다 뒤에 활동한 묵가 학자들이 쓴 것으로 본다. 저자의 이름은 알려져 있지 않다.

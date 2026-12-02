@@ -5,7 +5,7 @@ kind: biography
 summary: 찰리 테일러와 제작한 경량 알루미늄 가솔린 엔진과 프로펠러, 1903년 12월 17일 킬데블힐스에서 오빌(12초, 36.5m)과 윌버(59초, 260m)의 첫 동력 비행 성공을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Library of Congress, Encyclopaedia Britannica)"
 source_url: "https://www.britannica.com/biography/Wright-brothers"
-quotable: false
+quotable: true
 ---
 
 글라이더 조종에 성공한 라이트 형제는 1903년 동력 비행기 플라이어 1호(Wright Flyer) 제작에 들어갔다.

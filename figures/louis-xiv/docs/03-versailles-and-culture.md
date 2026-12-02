@@ -5,7 +5,7 @@ kind: event
 summary: 베르사유 궁전의 축조와 귀족 통제, 그리고 문학·음악·미술 등 궁정 문화의 융성.
 source: "AI 초안 — 교사 검토 전 (베르사유 궁전 공식 안내)"
 source_url: "https://en.chateauversailles.fr/discover/history"
-quotable: false
+quotable: true
 ---
 
 루이 14세는 파리 남서쪽 20킬로미터 지점에 있던 부왕의 작은 사냥용 별장 베르사유를 대대적으로 확장했다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 1921년 노벨 물리학상 수상 사유와 나치 독일을 피해 미국 프린스턴 고등연구소로 망명한 과정, 루스벨트 대통령 서한 사건을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (NobelPrize.org, Institute for Advanced Study Archives)"
 source_url: "https://www.ias.edu/albert-einstein"
-quotable: false
+quotable: true
 ---
 
 1922년 11월 스웨덴 왕립과학원은 1921년도 노벨 물리학상 수상자로 알베르트 아인슈타인을 공식 발표했다. 당시 노벨 위원회는 상대성이론에 대해 여전히 물리학계 일각에서 논쟁이 이어지고 있다는 점을 고려하여, 상대성이론이 아닌 '이론물리학에 기여한 공로와 특히 광전효과 법칙의 발견'을 명확한 수상 사유로 제시했다. 아인슈타인은 발표 당시 일본 등 아시아 순방길에 올라 있었기 때문에 그해 12월 스톡홀름 시상식에는 직접 참석하지 못했다.

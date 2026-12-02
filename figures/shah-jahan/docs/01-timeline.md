@@ -5,7 +5,7 @@ kind: timeline
 summary: 1592년 출생부터 무굴 제국 황제 즉위, 타지마할 건립, 아그라 요새 유폐와 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (브리태니커 백과사전 및 유네스코 세계유산 센터)"
 source_url: "https://www.britannica.com/biography/Shah-Jahan"
-quotable: false
+quotable: true
 ---
 
 1592년 1월 5일 무굴 제국의 도시 라호르에서 황제 자한기르의 아들로 태어났다.

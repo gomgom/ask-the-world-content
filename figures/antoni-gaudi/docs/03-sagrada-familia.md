@@ -5,7 +5,7 @@ kind: event
 summary: 1883년 수석 건축가 취임부터 40여 년에 걸친 헌신과 미완의 성당이 지닌 영적 의미.
 source: "AI 초안 — 교사 검토 전 (사그라다 파밀리아 대성당 공식 역사 자료)"
 source_url: "https://sagradafamilia.org/en/history-of-the-temple"
-quotable: false
+quotable: true
 ---
 
 바르셀로나의 성가족 대성당(사그라다 파밀리아)은 1882년 건축가 프란시스코 델 비야르의 설계로 처음 착공되었다.

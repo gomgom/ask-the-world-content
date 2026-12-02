@@ -5,7 +5,7 @@ kind: timeline
 summary: 1545년 출생부터 1598년 노량해전 전사까지의 주요 생애 기록.
 source: "AI 초안 — 교사 검토 전 (조선왕조실록 및 한국민족문화대백과사전)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0044900"
-quotable: false
+quotable: true
 ---
 
 1545년 4월 28일(음력 3월 8일) 한양 건천동에서 태어났다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 가난한 어린 시절과 인형극 놀이, 그리고 코펜하겐에서 겪은 수많은 실패와 배움의 기회.
 source: "AI 초안 — 교사 검토 전 (남덴마크대학교 안데르센 센터 전기)"
 source_url: "https://andersen.sdu.dk/liv/biografi/index_e.html"
-quotable: false
+quotable: true
 ---
 
 안데르센의 아버지는 책을 읽어주길 좋아하던 구두수선공이었고 어머니는 남의 집 빨래를 하던 세탁부였다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 대장장이 가문에서의 유년 시절과 자연을 모방한 혁신적인 구조 공학, 트렌카디스 기법.
 source: "AI 초안 — 교사 검토 전 (유네스코 세계유산 센터 자료)"
 source_url: "https://whc.unesco.org/en/list/320"
-quotable: false
+quotable: true
 ---
 
 가우디의 아버지는 구리판을 망치로 두드려 둥근 가마솥과 배관을 만드는 대장장이였다.

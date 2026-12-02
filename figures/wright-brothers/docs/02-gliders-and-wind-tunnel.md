@@ -5,7 +5,7 @@ kind: biography
 summary: 오토 릴리엔탈의 사고 이후 조종 기술에 주목해 날개 비틀기(윙 워핑)를 고안하고, 1901년 자체 풍동 실험을 거쳐 1902년 3축 조종 글라이더를 완성한 과정입니다.
 source: "AI 초안을 교사가 대조·수정 (Smithsonian National Air and Space Museum, Encyclopaedia Britannica)"
 source_url: "https://airandspace.si.edu/explore/stories/wright-brothers"
-quotable: false
+quotable: true
 ---
 
 독일의 글라이더 선구자 오토 릴리엔탈이 1896년 추락 사고로 사망했다.

@@ -5,7 +5,7 @@ kind: timeline
 summary: 출생부터 폭약 연구와 다이너마이트 특허, 노벨상 유언장 작성까지의 주요 시기.
 source: "AI 초안 — 교사 검토 전 (NobelPrize.org, Alfred Nobel's life and work)"
 source_url: "https://www.nobelprize.org/alfred-nobel/alfred-nobels-life-and-work/"
-quotable: false
+quotable: true
 ---
 
 1833년 10월 21일 스웨덴 스톡홀름에서 엔지니어 이마누엘 노벨의 셋째 아들로 태어났다.

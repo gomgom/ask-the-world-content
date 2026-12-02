@@ -5,7 +5,7 @@ kind: timeline
 summary: 1879년 독일 울름 출생부터 1905년 기적의 해, 1921년 노벨 물리학상, 1933년 미국 망명, 1955년 프린스턴 사망까지의 주요 사건.
 source: "AI 초안 — 교사 검토 전 (NobelPrize.org, Institute for Advanced Study Chronology)"
 source_url: "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/"
-quotable: false
+quotable: true
 ---
 
 1879년 3월 14일, 독일 제국 뷔르템베르크 왕국의 울름에서 태어났다.

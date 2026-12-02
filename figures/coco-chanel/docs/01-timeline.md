@@ -5,7 +5,7 @@ kind: biography
 summary: 가난한 어린 시절부터 패션 혁신, 제2차 세계대전의 위기와 만년의 복귀까지 전 생애의 주요 순간을 정리합니다.
 source: "AI 초안 — 교사 검토 전 (Encyclopaedia Britannica, The Metropolitan Museum of Art)"
 source_url: "https://www.britannica.com/biography/Coco-Chanel"
-quotable: false
+quotable: true
 ---
 
 - 1883년 8월 19일: 프랑스 소뮈르(Saumur)의 가난한 행상인 집안에서 태어났다. 본명은 가브리엘 보뇌르 샤넬(Gabrielle Bonheur Chanel)이다.

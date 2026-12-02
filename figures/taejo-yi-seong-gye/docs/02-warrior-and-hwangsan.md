@@ -5,7 +5,7 @@ kind: biography
 summary: 동북 변방의 기마 군단을 이끌고 홍건적과 왜구를 소탕하며 고려 최고의 명장으로 우뚝 선 과정.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '황산대첩', 고려사)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0065178"
-quotable: false
+quotable: true
 ---
 
 이성계의 가문은 대대로 동북면 화령 지방에서 여진족과 고려인들을 아우르며 강력한 군사력을 거느린 무인 집안이었다.

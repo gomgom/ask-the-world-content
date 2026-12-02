@@ -5,7 +5,7 @@ kind: biography
 summary: 1922년 고대 인도를 배경으로 한 소설 《싯다르타》의 줄거리와, 1919년부터 스위스 남부 몬타뇰라에 정착해 수채화와 정원 가꾸기로 보낸 삶을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Siddhartha')"
 source_url: "https://www.britannica.com/topic/Siddhartha-novel-by-Hesse"
-quotable: false
+quotable: true
 ---
 
 헤르만 헤세는 인도 선교사였던 외할아버지와 부모의 영향으로 동양 사상에 관심이 깊었다.

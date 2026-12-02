@@ -5,7 +5,7 @@ kind: biography
 summary: 1605년 출간된 『돈 키호테』 1부의 줄거리와 주인공 알론소 키하노(돈 키호테), 종자 산초 판사, 풍차 돌격 장면의 의미를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Don Quixote', 『돈 키호테』 원문)"
 source_url: "https://www.britannica.com/topic/Don-Quixote-novel"
-quotable: false
+quotable: true
 ---
 
 미겔 데 세르반테스는 만 쉰일곱 살이던 1605년 1월 마드리드에서 장편소설 『돈 키호테』 1부를 출간했다.

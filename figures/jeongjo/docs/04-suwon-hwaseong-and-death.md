@@ -5,7 +5,7 @@ kind: biography
 summary: 부친을 향한 효심과 신도시 수원 화성 축조, 그리고 과로와 지병으로 인한 승하.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '수원 화성', 화성성역의궤)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0064671"
-quotable: false
+quotable: true
 ---
 
 1789년 정조는 경기도 양주에 초라하게 묻혀 있던 아버지 사도세자의 묘를 명당으로 꼽히던 수원 화산으로 옮겼다.

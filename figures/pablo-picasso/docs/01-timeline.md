@@ -5,7 +5,7 @@ kind: timeline
 summary: 1881년 스페인 말라가 출생부터 청색·장미 시대, 입체주의 창시, 《게르니카》 제작과 1973년 사망까지의 주요 사건을 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Musée Picasso Paris, Museo Reina Sofía, Encyclopaedia Britannica)"
 source_url: "https://www.museepicassoparis.fr/en/pablo-picasso-biography"
-quotable: false
+quotable: true
 ---
 
 - 1881년 10월 25일: 파블로 피카소는 스페인 남부 안달루시아 지방의 말라가에서 미술 교사이자 화가인 호세 루이스 블라스코의 아들로 태어났다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 프롱드의 난이 안겨준 교훈, 친정 선포와 왕권신수설, 중앙집권 행정의 확립.
 source: "AI 초안 — 교사 검토 전 (브리태니커 및 프랑스 국립문서보관소)"
 source_url: "https://www.britannica.com/biography/Louis-XIV-king-of-France"
-quotable: false
+quotable: true
 ---
 
 루이 14세는 네 살 때 즉위하여 모후 안 도트리슈와 마자랭 추기경의 섭정 아래 자랐다.

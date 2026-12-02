@@ -5,7 +5,7 @@ kind: analysis
 summary: 니트로글리세린과 규조토를 섞은 다이너마이트가 여러 분야에 쓰인 과정을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (NobelPrize.org, 1996년 노벨상 시상식 개회사)"
 source_url: "https://www.nobelprize.org/ceremonies/1996-opening-address"
-quotable: false
+quotable: true
 ---
 
 노벨은 니트로글리세린을 더 쉽게 운반하고 다룰 방법을 연구했다. 그 과정에서 주목한 것이 구멍이 많은 흙인 '규조토'였다.

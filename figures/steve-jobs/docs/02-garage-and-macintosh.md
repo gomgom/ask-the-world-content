@@ -5,7 +5,7 @@ kind: biography
 summary: 차고에서 애플을 창업하고 애플 II와 매킨토시를 통해 컴퓨터를 누구나 쓸 수 있는 도구로 바꾼 과정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (컴퓨터 역사 박물관 'Revolution' 전시, 브리태니커)"
 source_url: "https://www.computerhistory.org/revolution/personal-computers/17/312"
-quotable: false
+quotable: true
 ---
 
 1970년대 중반까지만 해도 컴퓨터는 연구소나 대기업의 커다란 방 한구석을 차지하는 값비싸고 거대한 기계였다. 평범한 개인이 집에서 컴퓨터를 쓴다는 것은 상상하기 어려운 시절이었다.

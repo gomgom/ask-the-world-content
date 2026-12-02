@@ -5,7 +5,7 @@ kind: biography
 summary: 니콜라 피사노 공방에서의 수련, 시에나 대성당 설교단 작업, 로마에서 제작한 키보리오와 성 베드로 청동 좌상을 살펴봅니다.
 source: "AI 초안 — 교사 검토 전 (워싱턴앤드리대 'Florence As It Was' 인물 항목)"
 source_url: "https://florenceasitwas.wlu.edu/people/arnolfo-di-cambio"
-quotable: false
+quotable: true
 ---
 
 아르놀포 디 캄비오는 1240년대에 이탈리아 토스카나 지방의 콜레 디 발델사에서 태어났다. 그는 젊은 시절 당대 최고의 조각가였던 니콜라 피사노의 공방에 들어가 기술과 예술적 안목을 익혔다.

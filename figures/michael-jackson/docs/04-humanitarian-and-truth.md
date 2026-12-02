@@ -5,7 +5,7 @@ kind: biography
 summary: 〈We Are the World〉와 자선 활동, 피부 질환과 어린 시절에 대한 본인의 설명, 2005년 재판의 평결을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (GRAMMY.com 'Michael Jackson', 브리태니커 'Michael Jackson')"
 source_url: "https://www.britannica.com/biography/Michael-Jackson"
-quotable: false
+quotable: true
 ---
 
 마이클 잭슨은 음악으로 어려운 이들을 돕는 활동에도 힘을 쏟았다. 1985년 그는 라이오넬 리치와 함께 에티오피아 기근 피해자들을 돕기 위한 자선 프로젝트 싱글 〈We Are the World〉를 공동 작곡했다. 스티비 원더, 브루스 스프링스틴, 밥 딜런 등 미국의 음악가 40여 명이 한자리에 모여 부른 이 노래는 많은 구호 기금을 모았다. 1992년에는 어려운 처지의 아이들을 돕기 위해 '힐 더 월드 재단(Heal the World Foundation)'을 세웠다.

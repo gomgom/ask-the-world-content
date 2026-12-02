@@ -5,7 +5,7 @@ kind: biography
 summary: 진혼곡 《레퀴엠》의 의뢰와 미완성, 35세의 병사와 살리에리 독살설의 허구.
 source: "AI 초안 — 교사 검토 전 (모차르테움 재단 및 브리태니커)"
 source_url: "https://mozarteum.at/en/wolfgang-amade-mozart"
-quotable: false
+quotable: true
 ---
 
 1791년 여름 한 심부름꾼이 이름을 밝히지 않은 의뢰인을 대신해 모차르트를 찾아와 죽은 자를 위한 미사곡인 《레퀴엠》 작곡을 의뢰했다.

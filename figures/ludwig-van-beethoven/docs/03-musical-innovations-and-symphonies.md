@@ -5,7 +5,7 @@ kind: analysis
 summary: 교향곡 3번 영웅, 5번, 9번 합창의 음악사적 혁신과 대화첩을 쓰면서도 포기하지 않은 창작 세계를 설명합니다.
 source: "AI 초안 — 교사 검토 전 (유네스코 세계기록유산 및 베토벤 하우스)"
 source_url: "https://www.beethoven.de/en/beethoven"
-quotable: false
+quotable: true
 ---
 
 베토벤은 하이든과 모차르트가 정립한 고전주의 양식을 계승하면서도, 틀을 과감하게 깨뜨리고 작곡가의 사상과 격정적인 감정을 음악에 불어넣었다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 1871년 『인간의 유래』 출간과 난초·식충식물·지렁이 실험 등 다운 하우스에서의 만년 연구를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Charles Darwin', TalkOrigins 'The Lady Hope Story')"
 source_url: "https://www.britannica.com/biography/Charles-Darwin/On-the-Origin-of-Species"
-quotable: false
+quotable: true
 ---
 
 1859년 출간된 『종의 기원』은 많은 사람이 생물 종은 변하지 않는다고 믿던 영국 사회에서 큰 논쟁을 불러일으켰다.

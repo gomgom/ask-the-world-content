@@ -5,7 +5,7 @@ kind: biography
 summary: 종로 다방 제비에서의 문학적 교류, 구인회 활동, 그리고 새로운 문학을 찾아 떠난 도쿄에서의 안타까운 요절을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (한국학중앙연구원 한국민족문화대백과사전)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0044568"
-quotable: false
+quotable: true
 ---
 
 폐결핵으로 총독부 기수직을 그만둔 후, 이상은 종로에 다방 '제비'를 열었다. 당시 제비 다방은 가난하고 외로운 문인과 예술가들이 모여드는 일종의 문화적 사랑방이었다.

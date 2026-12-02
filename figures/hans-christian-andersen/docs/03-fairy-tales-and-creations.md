@@ -5,7 +5,7 @@ kind: event
 summary: 민담의 단순 기록을 넘어선 창작 동화의 개척과 《미운 오리 새끼》 등 주요 작품의 문학적 세계.
 source: "AI 초안 — 교사 검토 전 (남덴마크대학교 안데르센 센터 작품 목록)"
 source_url: "https://andersen.sdu.dk/vaerk/register/index_e.html"
-quotable: false
+quotable: true
 ---
 
 1835년 안데르센은 첫 소설 《즉흥시인》을 발표하여 유럽 전역에서 큰 성공을 거두었다.

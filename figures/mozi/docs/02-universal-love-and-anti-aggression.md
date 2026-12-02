@@ -5,7 +5,7 @@ kind: analysis
 summary: 서로를 돌보자는 겸애와 침략 전쟁을 비판하는 비공을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (Chinese Text Project, 《묵자》 겸애·비공편)"
 source_url: "https://ctext.org/mozi"
-quotable: false
+quotable: true
 ---
 
 묵가의 핵심 가르침 가운데 하나는 겸애다. 나와 내 가족만 생각하지 말고 다른 사람의 안전과 이익도 함께 돌보자는 뜻이다. 묵가는 사람들이 서로를 해치지 않고 도울 때 사회의 다툼을 줄일 수 있다고 보았다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 동래현 관노 출신의 기술자가 궁중에서 일하며 벼슬에 오른 과정.
 source: "AI 초안 — 교사 검토 전 (세종실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0048697"
-quotable: false
+quotable: true
 ---
 
 장영실은 중국계 귀화인과 기녀 사이에서 태어났다고 전하며, 동래현의 관노로 지냈다.

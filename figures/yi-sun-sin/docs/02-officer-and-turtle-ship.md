@@ -5,7 +5,7 @@ kind: biography
 summary: 늦은 무과 급제 이후의 강직한 관직 생활과 전라좌수영에서의 철저한 전쟁 대비 및 거북선 개량.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '거북선', 난중일기)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0001833"
-quotable: false
+quotable: true
 ---
 
 이순신은 스물여덟 살(세는나이)이던 1572년 훈련원 별과 시험에서 말을 타다 낙마하여 다리가 부러지는 부상을 입었다.

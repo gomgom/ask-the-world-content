@@ -5,7 +5,7 @@ kind: biography
 summary: 생레미 요양원 시절의 걸작 창작과 오베르쉬르우아즈에서의 생애 마지막 순간 및 유산.
 source: "AI 초안 — 교사 검토 전 (뉴욕 현대미술관 및 반 고흐 미술관 소장 자료)"
 source_url: "https://www.moma.org/collection/works/79802"
-quotable: false
+quotable: true
 ---
 
 1889년 5월 빈센트 반 고흐는 건강을 회복하기 위해 생레미드프로방스의 생폴드모졸 요양원에 스스로 들어갔다.

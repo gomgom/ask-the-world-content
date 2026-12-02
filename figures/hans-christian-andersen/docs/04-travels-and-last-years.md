@@ -5,7 +5,7 @@ kind: biography
 summary: 평생에 걸친 여행을 통한 창작의 확장과 고향의 명예 시민 추대, 그리고 평화로운 임종.
 source: "AI 초안 — 교사 검토 전 (남덴마크대학교 안데르센 센터 전기)"
 source_url: "https://andersen.sdu.dk/liv/biografi/index_e.html"
-quotable: false
+quotable: true
 ---
 
 안데르센은 여행하는 것은 곧 살아 있는 것이라는 말을 남기며 평생 동안 30회에 달하는 긴 해외여행을 떠났다.

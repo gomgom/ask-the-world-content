@@ -5,7 +5,7 @@ kind: biography
 summary: 《모비 딕》의 초기 흥행 부진과 창고 화재, 1853년 단편 《필경사 바틀비》와 1855년 《베니토 세레노》 등 중단편 작품 세계를 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Bartleby, the Scrivener')"
 source_url: "https://www.britannica.com/topic/Bartleby-the-Scrivener"
-quotable: false
+quotable: true
 ---
 
 허먼 멜빌이 1851년 출간한 『모비 딕』은 가벼운 남태평양 모험담을 기대했던 독자들과 평론가들로부터 난해하고 산만하다는 평가를 받았다.

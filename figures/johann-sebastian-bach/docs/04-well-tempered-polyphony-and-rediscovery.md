@@ -5,7 +5,7 @@ kind: analysis
 summary: 《평균율 클라비어 곡집》의 의미와 바흐 사후 작품 전승, 1829년 공연의 영향을 정리한다.
 source: "AI가 작성한 요약 — Bach-Archiv Leipzig 연표와 Boston Baroque 공연 해설 참고; 교사 검토 전"
 source_url: "https://www.bachmuseumleipzig.de/en/neutral/johann-sebastian-bach-%E2%94%80-chronology"
-quotable: false
+quotable: true
 ---
 
 바흐의 《평균율 클라비어 곡집》 제1권은 1722년에 완성되었다. 모든 장조와 단조에 해당하는 24개의 전주곡과 푸가가 담겼다. 제목의 '잘 조율된'이라는 말만으로 바흐가 오늘날 쓰는 12평균율을 고안했거나 이 곡집이 정확히 그 조율법으로 연주되어야 한다고 말할 수 없다.

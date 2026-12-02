@@ -5,7 +5,7 @@ kind: timeline
 summary: 1819년 뉴욕 출생부터 아버지의 별세, 1841년 포경선 아쿠쉬네트호 승선과 남태평양 항해, 초기작 《타이피》·《오무》 출간과 1891년 사망까지를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Herman Melville')"
 source_url: "https://www.britannica.com/biography/Herman-Melville"
-quotable: false
+quotable: true
 ---
 
 허먼 멜빌은 1819년 8월 1일 미국 뉴욕에서 태어났다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 흰 갑옷과 깃발, 1429년 4월 오를레앙 입성과 5월 8일 포위 해제, 루아르강 유역 전투 승리와 1429년 7월 17일 랭스 대성당 샤를 7세 대관식을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Siege of Orléans')"
 source_url: "https://www.britannica.com/event/Siege-of-Orleans"
-quotable: false
+quotable: true
 ---
 
 푸아티에의 신학자 검증을 통과한 잔 다르크는 1429년 봄 왕세자 샤를로부터 몸에 맞춘 흰 갑옷과 백합 문양이 그려진 흰 깃발을 받았다.

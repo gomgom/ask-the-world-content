@@ -5,7 +5,7 @@ kind: biography
 summary: 파산 위기의 애플로 돌아와 아이맥, 아이팟, 아이폰으로 전 세계 디지털 문화를 바꾼 눈부신 혁신을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Encyclopaedia Britannica, Computer History Museum)"
 source_url: "https://www.britannica.com/biography/Steve-Jobs"
-quotable: false
+quotable: true
 ---
 
 1996년 12월, 경영 부진으로 어려움에 빠진 애플은 차세대 운영체제를 확보하기 위해 잡스의 회사인 넥스트를 인수한다고 발표했고, 인수는 1997년 2월에 마무리되었다. 1997년 스티브 잡스는 12년 만에 친정인 애플로 복귀했고, 연봉 1달러를 받으며 위기에 처한 회사를 정상화하는 임무를 맡았다.

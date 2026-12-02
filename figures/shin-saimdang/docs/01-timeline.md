@@ -5,7 +5,7 @@ kind: timeline
 summary: 1504년 강릉 오죽헌 출생부터 예술 활동, 가족과 1551년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '신사임당', 율곡전서 선비행장)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0033037"
-quotable: false
+quotable: true
 ---
 
 1504년 음력 10월 29일 강원도 강릉 북평촌 오죽헌에서 진사 신명화와 용인 이씨의 둘째 딸로 태어났다.

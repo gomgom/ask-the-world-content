@@ -5,7 +5,7 @@ kind: timeline
 summary: 1564년 스트랫퍼드어폰에이번 세례 기록부터 런던 극단 활동, 글로브 극장 건립, 1616년 사망과 사후 제1집 출간까지의 연표입니다.
 source: "AI 초안을 교사가 대조·수정 (Folger Shakespeare Library, Shakespeare Birthplace Trust, Encyclopaedia Britannica)"
 source_url: "https://www.folger.edu/explore/shakespeares-life/"
-quotable: false
+quotable: true
 ---
 
 - 1564년 4월 26일: 윌리엄 셰익스피어는 잉글랜드 워릭셔주 스트랫퍼드어폰에이번의 삼위일체 교회에서 유아 세례를 받았다.

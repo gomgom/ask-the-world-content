@@ -5,7 +5,7 @@ kind: biography
 summary: 1893년 킹핀 조향 기구와 4륜차 빅토리아, 1894년 소형차 벨로, 1896년 수평대향 엔진 개발 및 1926년 다임러-벤츠 합병 과정을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Karl Benz')"
 source_url: "https://www.britannica.com/biography/Karl-Benz"
-quotable: false
+quotable: true
 ---
 
 카를 벤츠는 3륜 자동차가 커브를 돌 때 안정성이 떨어지는 문제를 해결하기 위해 수년 동안 4륜 조향 장치를 연구했다.

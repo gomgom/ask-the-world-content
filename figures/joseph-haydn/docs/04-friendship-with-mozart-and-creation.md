@@ -5,7 +5,7 @@ kind: analysis
 summary: 모차르트의 천재성을 질투 없이 아낀 우정, 베토벤을 빈으로 이끈 인연, 런던에서의 대성공과 오라토리오 천지창조의 탄생을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (에스테르하지 재단 하이든 자료)"
 source_url: "https://esterhazy.at/joseph-haydn/joseph-haydns-werdegang/joseph-haydn"
-quotable: false
+quotable: true
 ---
 
 하이든의 위대함은 음악적 성취뿐만 아니라 후배들을 품어 안은 넓은 도량과 인품에서 더욱 빛난다.

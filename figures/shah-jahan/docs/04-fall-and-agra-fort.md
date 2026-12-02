@@ -5,7 +5,7 @@ kind: biography
 summary: 황위 계승 전쟁과 아들 아우랑제브에 의한 아그라 요새 유폐, 그리고 마지막 날들.
 source: "AI 초안 — 교사 검토 전 (유네스코 세계유산 '아그라 요새')"
 source_url: "https://whc.unesco.org/en/list/251"
-quotable: false
+quotable: true
 ---
 
 1657년 9월 샤 자한은 갑작스러운 중병에 걸려 국정을 돌보지 못하게 되었다.

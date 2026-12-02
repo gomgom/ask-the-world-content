@@ -5,7 +5,7 @@ kind: timeline
 summary: 1335년 출생부터 황산대첩, 위화도 회군, 조선 건국과 한양 천도, 1408년 승하까지의 사료 기록.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '태조', 조선왕조실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0059033"
-quotable: false
+quotable: true
 ---
 
 1335년 10월 27일(음력 10월 11일) 화령부(함경도 영흥)에서 이자춘의 둘째 아들로 태어났다.

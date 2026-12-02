@@ -5,7 +5,7 @@ kind: biography
 summary: 폐품 조각 《황소 머리》, 발로리스 도자기 작업, 고전 명화 재해석 등 말년까지 이어진 다양한 매체 실험을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Musée Picasso Paris, Encyclopaedia Britannica)"
 source_url: "https://www.britannica.com/biography/Pablo-Picasso"
-quotable: false
+quotable: true
 ---
 
 파블로 피카소는 유화뿐 아니라 조각, 판화, 무대 미술, 도자기 등 여러 예술 분야에서 새로운 재료를 실험했다.

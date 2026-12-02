@@ -5,7 +5,7 @@ kind: biography
 summary: 금성의 위상 변화와 태양 흑점 관측을 통한 코페르니쿠스 지동설 지지, 1632년 《두 우주 체계에 관한 대화》 출간과 1633년 로마 종교재판소 재판을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Galileo')"
 source_url: "https://www.britannica.com/biography/Galileo"
-quotable: false
+quotable: true
 ---
 
 피렌체로 옮긴 갈릴레오 갈릴레이는 1610년 가을부터 금성을 꾸준히 관측했다.

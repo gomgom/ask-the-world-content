@@ -5,7 +5,7 @@ kind: timeline
 summary: 1547년 스페인 출생부터 이탈리아 체류, 1571년 레판토 해전 참전과 왼손 부상, 1616년 별세까지의 생애를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Miguel de Cervantes')"
 source_url: "https://www.britannica.com/biography/Miguel-de-Cervantes"
-quotable: false
+quotable: true
 ---
 
 미겔 데 세르반테스는 1547년 스페인 알칼라데에나레스에서 태어났다.

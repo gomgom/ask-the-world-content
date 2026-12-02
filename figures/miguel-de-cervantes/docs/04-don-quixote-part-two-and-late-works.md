@@ -5,7 +5,7 @@ kind: biography
 summary: 『돈 키호테』 1부의 인기와 가난, 1613년 『모범 소설집』, 가짜 속편이 나온 뒤인 1615년 『돈 키호테』 2부 출간 및 1616년 별세를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Miguel de Cervantes')"
 source_url: "https://www.britannica.com/biography/Miguel-de-Cervantes/Publication-of-Don-Quixote"
-quotable: false
+quotable: true
 ---
 
 1605년 출간된 『돈 키호테』 1부는 스페인 전역과 유럽 각지에서 큰 인기를 얻었다.

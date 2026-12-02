@@ -5,7 +5,7 @@ kind: timeline
 summary: 1852년 카탈루냐 출생부터 건축 활동, 사그라다 파밀리아 착공과 1926년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (사그라다 파밀리아 재단 가우디 전기)"
 source_url: "https://sagradafamilia.org/en/antoni-gaudi"
-quotable: false
+quotable: true
 ---
 
 1852년 6월 25일 스페인 카탈루냐 지방의 레우스에서 구리 세공 대장장이의 아들로 태어났다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 베르타 폰 주트너와의 교류, 다섯 분야를 지정한 유언장, 첫 시상을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (NobelPrize.org, Alfred Nobel's life and work)"
 source_url: "https://www.nobelprize.org/alfred-nobel/alfred-nobels-life-and-work/"
-quotable: false
+quotable: true
 ---
 
 알프레드 노벨은 발명과 사업으로 큰 재산을 모았다. 그는 평화운동가 베르타 폰 주트너와 교류했고, 편지를 주고받았다. 노벨상 공식 자료는 이 교류가 평화상을 유언장에 넣는 데 영향을 주었을 가능성을 설명한다.

@@ -5,7 +5,7 @@ kind: event
 summary: 당파를 초월한 탕평책, 규장각을 통한 인재 양성과 서얼 등용, 신해통공의 민생 경제 개혁.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '규장각', 정조실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0007273"
-quotable: false
+quotable: true
 ---
 
 정조는 특정 붕당이 권력을 독점하는 폐단을 막기 위해 영조의 탕평책을 계승하고 더욱 발전시켰다.

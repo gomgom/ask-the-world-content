@@ -5,7 +5,7 @@ kind: event
 summary: 궁정 예속 탈피와 빈 정착, 다 폰테와의 3대 오페라 협업, 하이든과의 우정과 창작 전성기.
 source: "AI 초안 — 교사 검토 전 (잘츠부르크 모차르테움 재단)"
 source_url: "https://mozarteum.at/en/wolfgang-amade-mozart"
-quotable: false
+quotable: true
 ---
 
 잘츠부르크 궁정의 콜로레도 대주교는 음악가를 하인 취급하며 모차르트의 자유로운 음악적 활동을 엄격히 통제했다.

@@ -5,7 +5,7 @@ kind: timeline
 summary: 1805년 덴마크 오덴세 출생부터 코펜하겐 상경, 동화 발표와 1875년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (남덴마크대학교 안데르센 센터 연표)"
 source_url: "https://andersen.sdu.dk/liv/tidstavle/index_e.html"
-quotable: false
+quotable: true
 ---
 
 1805년 4월 2일 덴마크 퓐섬의 오덴세에서 가난한 구두수선공의 아들로 태어났다.

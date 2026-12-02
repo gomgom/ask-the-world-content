@@ -5,7 +5,7 @@ kind: analysis
 summary: 친아들 콤모두스에게 제위를 물려준 배경과 비판, 기독교 박해의 시대적 한계, 영화 글래디에이터의 허구를 바로잡습니다.
 source: "AI 초안 — 교사 검토 전 (카시우스 디오 《로마사》 72권 영역본, LacusCurtius)"
 source_url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72*.html"
-quotable: false
+quotable: true
 ---
 
 마르쿠스 아우렐리우스는 고결한 인품과 철학으로 칭송받았지만, 역사적으로 뼈아픈 비판과 한계 또한 안고 있다.

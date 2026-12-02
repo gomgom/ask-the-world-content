@@ -5,7 +5,7 @@ kind: biography
 summary: 압축공기 케이슨 공법의 도입과 도루강 철교, 가라비 고가교 등 혁신적 철골 트러스 구조의 발전.
 source: "AI 초안 — 교사 검토 전 (구스타브 에펠 후손 협회 자료)"
 source_url: "https://gustaveeiffel.com"
-quotable: false
+quotable: true
 ---
 
 에펠은 화학과 금속 야금학을 전공한 뒤 철도 건설 붐이 일던 19세기 중반 프랑스 철도 회사에서 경력을 시작했다.

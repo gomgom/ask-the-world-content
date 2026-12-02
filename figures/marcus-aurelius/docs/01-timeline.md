@@ -5,7 +5,7 @@ kind: timeline
 summary: 서기 121년 로마 출생부터 스토아 철학 공부, 황제 즉위, 안토니누스 역병과 마르코만니 전쟁, 명상록 집필과 180년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (스탠퍼드 철학 백과사전 'Marcus Aurelius')"
 source_url: "https://plato.stanford.edu/entries/marcus-aurelius/"
-quotable: false
+quotable: true
 ---
 
 서기 121년 4월 26일 로마의 명문 귀족 가문에서 태어났다.

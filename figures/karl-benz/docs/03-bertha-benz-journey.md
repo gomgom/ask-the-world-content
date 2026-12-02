@@ -5,7 +5,7 @@ kind: biography
 summary: 1888년 8월 아내 베르타 벤츠와 두 아들이 만하임에서 포르츠하임까지 약 106km를 주행하며 가솔린 자동차의 실용성을 증명한 과정과 기술 개량을 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Karl Benz', 'Bertha Benz')"
 source_url: "https://www.britannica.com/biography/Bertha-Benz"
-quotable: false
+quotable: true
 ---
 
 카를 벤츠는 1886년 특허를 받은 뒤 2호차와 3호차로 자동차의 성능을 개량했다.

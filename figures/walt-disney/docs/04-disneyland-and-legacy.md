@@ -5,7 +5,7 @@ kind: biography
 summary: 두 딸을 보며 구상한 테마파크, WED 엔터프라이즈와 TV 방송 진출, 1955년 애너하임 디즈니랜드 개장, 1964년 뉴욕 세계박람회와 1966년 별세를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Disneyland')"
 source_url: "https://www.britannica.com/place/Disneyland"
-quotable: false
+quotable: true
 ---
 
 월트 디즈니는 주말마다 두 딸 다이앤과 샤론을 데리고 유원지에 가곤 했다.

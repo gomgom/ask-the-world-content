@@ -5,7 +5,7 @@ kind: biography
 summary: 미국 《자유의 여신상》 내부 철골 구조 설계와 만년의 풍동 실험을 통한 과학적 공헌.
 source: "AI 초안 — 교사 검토 전 (미국 국립공원관리청 및 브리태니커)"
 source_url: "https://www.nps.gov/stli/learn/historyculture/index.htm"
-quotable: false
+quotable: true
 ---
 
 1879년 조각가 바르톨디는 미국에 보낼 《자유의 여신상》의 내부 설계를 맡았던 건축가 비올레르뒤크가 사망하자 에펠을 찾아왔다.

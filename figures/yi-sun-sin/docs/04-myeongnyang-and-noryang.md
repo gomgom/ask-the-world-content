@@ -5,7 +5,7 @@ kind: event
 summary: 파직과 복귀, 명량의 전과, 노량에서의 전사를 기록과 구분해 설명한다.
 source: "AI가 작성한 요약 — 국사편찬위원회 우리역사넷 한국사 연대기와 한국학중앙연구원 인물 항목 참고; 교사 검토 전"
 source_url: "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i302300"
-quotable: false
+quotable: true
 ---
 
 1597년 이순신은 파직되어 옥고를 치른 뒤 백의종군했다. 같은 해 원균이 지휘한 조선 수군은 칠천량해전에서 큰 피해를 입었다. 이순신은 다시 삼도수군통제사로 임명되어 남은 함선을 모았다.

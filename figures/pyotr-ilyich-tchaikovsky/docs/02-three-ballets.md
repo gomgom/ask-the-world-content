@@ -5,7 +5,7 @@ kind: biography
 summary: 발레 음악을 교향곡 수준으로 끌어올린 《백조의 호수》, 《잠자는 숲속의 미녀》, 《호두까기 인형》의 작곡 과정과 악기 첼레스타의 도입을 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Swan Lake', 'The Nutcracker')"
 source_url: "https://www.britannica.com/topic/The-Nutcracker"
-quotable: false
+quotable: true
 ---
 
 19세기 중반까지 유럽에서 발레 음악은 무용수들의 춤 동작을 맞추기 위한 가벼운 반주 음악으로 여겨지는 경우가 많았다.

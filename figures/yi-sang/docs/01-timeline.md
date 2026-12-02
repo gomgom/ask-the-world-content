@@ -5,7 +5,7 @@ kind: biography
 summary: 본명 김해경으로 태어나 건축 기사에서 문학의 혁신가로 살다 스물여섯에 요절하기까지의 연표를 정리합니다.
 source: "AI 초안 — 교사 검토 전 (한국학중앙연구원 한국민족문화대백과사전)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0044568"
-quotable: false
+quotable: true
 ---
 
 - 1910년 9월 23일: 서울에서 아버지 김연창과 어머니 박세창의 2남 1녀 가운데 맏아들로 태어났다. 본명은 김해경(金海卿)이다.

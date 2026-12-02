@@ -5,7 +5,7 @@ kind: analysis
 summary: 기원전 64년 집정관 당선과 63년 재임, 카틸리나의 국가 전복 음모 진압, 국부 칭호와 즉결 처형 논란, 정적에 의한 추방과 복귀를 살펴봅니다.
 source: "AI 초안 — 교사 검토 전 (플루타르코스 《키케로전》 영역본, LacusCurtius)"
 source_url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Cicero*.html"
-quotable: false
+quotable: true
 ---
 
 기원전 64년, 키케로는 귀족 출신이 아닌 가문으로는 수십 년 만에 처음으로 로마 공화정 최고 관직인 집정관에 당선되어 이듬해인 기원전 63년 집정관을 지냈다.

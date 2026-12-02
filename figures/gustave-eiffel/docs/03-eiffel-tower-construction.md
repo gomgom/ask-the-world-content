@@ -5,7 +5,7 @@ kind: event
 summary: 1889년 파리 만국박람회 300미터 철탑의 기획, 예술가들의 반대 극복, 정밀 시공과 성공.
 source: "AI 초안 — 교사 검토 전 (에펠탑 공식 웹사이트 역사관)"
 source_url: "https://www.toureiffel.paris/en/the-monument/history"
-quotable: false
+quotable: true
 ---
 
 1889년 프랑스혁명 100주년을 기념하여 열리는 파리 만국박람회를 앞두고 300미터 높이의 기념탑 건립 공모전이 열렸다.

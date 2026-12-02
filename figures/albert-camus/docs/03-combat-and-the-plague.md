@@ -5,7 +5,7 @@ kind: biography
 summary: 제2차 세계대전 중 레지스탕스 지하 신문 《콩바》 편집장 활동, 1947년 소설 《페스트》에 담긴 시민들의 연대, 1951년 《반항하는 인간》을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'The Plague')"
 source_url: "https://www.britannica.com/topic/The-Plague-novel-by-Camus"
-quotable: false
+quotable: true
 ---
 
 제2차 세계대전 중 나치 독일이 프랑스를 점령하자 알베르 카뮈는 1943년 프랑스 레지스탕스 저항 조직에 가담했다.

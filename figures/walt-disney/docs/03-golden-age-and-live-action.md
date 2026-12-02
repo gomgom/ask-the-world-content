@@ -5,7 +5,7 @@ kind: biography
 summary: 《피노키오》·《판타지아》(1940), 《덤보》(1941), 《밤비》(1942), 《신데렐라》(1950), 자연 다큐멘터리와 《메리 포핀스》(1964) 등 주요 작품을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Walt Disney')"
 source_url: "https://www.britannica.com/biography/Walt-Disney"
-quotable: false
+quotable: true
 ---
 
 월트 디즈니는 1937년 개봉한 『백설공주와 일곱 난쟁이』의 수익으로 캘리포니아주 버뱅크에 새로운 스튜디오를 지었다.

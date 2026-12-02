@@ -5,7 +5,7 @@ kind: analysis
 summary: 1876년 걸작 발레 실비아의 탄생, 발레 음악을 교향악적 차원으로 끌어올린 업적, 차이콥스키의 극찬 서한을 다룹니다.
 source: "AI가 작성한 요약 — Tchaikovsky Research의 1877년 편지 원문과 번역 참고; 교사 검토 전"
 source_url: "https://en.tchaikovsky-research.net/pages/L%C3%A9o_Delibes"
-quotable: false
+quotable: true
 ---
 
 1876년 레오 들리브는 파리 오페라 극장의 화려한 신축 건물(가르니에 궁)에서 필생의 역작인 발레 《실비아》를 초연했다. 달과 사냥의 여신 다이애나를 섬기는 님프 실비아와 양치기 아민타의 사랑 이야기를 다룬 고전 신화 발레였다.

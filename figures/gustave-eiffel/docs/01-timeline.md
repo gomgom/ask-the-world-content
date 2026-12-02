@@ -5,7 +5,7 @@ kind: timeline
 summary: 1832년 디종 출생부터 철도 교량 건설, 에펠탑 완공, 항공역학 연구와 1923년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (에펠탑 공식 역사 자료 및 브리태니커)"
 source_url: "https://www.toureiffel.paris/en/the-monument/history"
-quotable: false
+quotable: true
 ---
 
 1832년 12월 15일 프랑스 코트도르주 디종에서 태어났다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 시청각장애인 최초로 래드클리프 칼리지를 우등 졸업하고, 자서전 《내 삶의 이야기》를 통해 전 세계에 감동을 전한 여정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Encyclopaedia Britannica, American Foundation for the Blind)"
 source_url: "https://www.britannica.com/biography/Helen-Keller"
-quotable: false
+quotable: true
 ---
 
 헬렌 켈러는 기초 교육에 만족하지 않고 비장애인 학생들과 함께 고등 교육을 받겠다는 꿈을 품었다. 1900년 그는 하버드 대학교의 여자 단과대학이었던 래드클리프 칼리지(Radcliffe College)에 당당히 합격했다.

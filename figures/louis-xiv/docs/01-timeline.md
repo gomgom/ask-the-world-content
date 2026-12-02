@@ -5,7 +5,7 @@ kind: timeline
 summary: 1638년 출생부터 친정 선포, 베르사유 천도, 낭트 칙령 폐지와 1715년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (베르사유 궁전 공식 역사 자료)"
 source_url: "https://en.chateauversailles.fr/discover/history"
-quotable: false
+quotable: true
 ---
 
 1638년 9월 5일 프랑스 생제르맹앙레 궁전에서 루이 13세의 아들로 태어났다.

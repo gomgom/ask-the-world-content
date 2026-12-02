@@ -5,7 +5,7 @@ kind: biography
 summary: 1937년 스페인 내전 중 제작한 반전 벽화 《게르니카》의 배경과 상징, 그 뒤의 전쟁 반대 그림 《납골당》·《한국에서의 학살》, 그리고 평화의 비둘기 석판화를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Museo Nacional Centro de Arte Reina Sofía; 《납골당》·《한국에서의 학살》은 위키백과 'The Charnel House'·'Massacre in Korea'·'한국에서의 학살')"
 source_url: "https://www.museoreinasofia.es/en/collection/artwork/guernica"
-quotable: false
+quotable: true
 ---
 
 1936년 스페인에서 내전이 일어났다.

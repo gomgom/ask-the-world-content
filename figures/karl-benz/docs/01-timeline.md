@@ -5,7 +5,7 @@ kind: timeline
 summary: 1844년 독일 뮐부르크 출생부터 카를스루에 공과대학 수학, 베르타 링거와의 결혼, 1926년 다임러-벤츠 합병과 1929년 사망까지의 주요 생애를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica, Wikipedia 'Karl Benz')"
 source_url: "https://www.britannica.com/biography/Karl-Benz"
-quotable: false
+quotable: true
 ---
 
 카를 벤츠는 1844년 11월 25일 독일 남서부 바덴 대공국의 뮐부르크(현재 카를스루에의 일부)에서 태어난 기계 기술자다.

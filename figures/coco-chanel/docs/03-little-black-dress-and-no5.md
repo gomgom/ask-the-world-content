@@ -5,7 +5,7 @@ kind: biography
 summary: 상복의 색을 세련된 일상복으로 바꾼 검은 드레스, 인공 향료를 도입한 향수 No. 5, 커스튬 주얼리의 혁신을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (The Metropolitan Museum of Art, Encyclopaedia Britannica)"
 source_url: "https://www.metmuseum.org/toah/hd/chan/hd_chan.htm"
-quotable: false
+quotable: true
 ---
 
 1920년대 샤넬은 패션의 역사에 남을 두 가지 상징적인 창작물을 세상에 선보였다. 하나는 향수 '샤넬 No. 5'이고, 다른 하나는 '리틀 블랙 드레스(Little Black Dress)'였다.

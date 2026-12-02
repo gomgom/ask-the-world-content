@@ -5,7 +5,7 @@ kind: timeline
 summary: 1412년경 동레미 출생과 백년전쟁 배경, 열세 살 무렵의 소명, 1429년 보쿨뢰르 출발과 시농성 왕세자 샤를 알현, 푸아티에 검증까지를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Saint Joan of Arc')"
 source_url: "https://www.britannica.com/biography/Saint-Joan-of-Arc"
-quotable: false
+quotable: true
 ---
 
 잔 다르크는 1412년경 프랑스 북동부 로렌 지방의 농촌 마을 동레미(Domrémy)에서 태어나 백년전쟁 중 프랑스군을 이끈 인물이다.

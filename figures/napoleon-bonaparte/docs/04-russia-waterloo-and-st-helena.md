@@ -5,7 +5,7 @@ kind: biography
 summary: 이베리아반도 전쟁, 1812년 러시아 원정 실패, 1814년 엘바섬 유배, 1815년 백일천하와 워털루 전투 패배, 세인트헬레나섬 유배와 1821년 사망을 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Battle of Waterloo')"
 source_url: "https://www.britannica.com/event/Battle-of-Waterloo"
-quotable: false
+quotable: true
 ---
 
 나폴레옹 보나파르트는 대륙봉쇄령을 강제하기 위해 1808년 포르투갈과 스페인이 있는 이베리아반도에 군대를 보냈다.

@@ -5,7 +5,7 @@ kind: timeline
 summary: 1958년 인디애나주 게리 출생부터 잭슨 파이브, 《Thriller》의 대성공, 문워크, 자선 활동, 2009년 사망까지의 주요 사건.
 source: "AI 초안 — 교사 검토 전 (Rock and Roll Hall of Fame, Grammy.com Official Artist Bio)"
 source_url: "https://www.rockhall.com/inductees/michael-jackson"
-quotable: false
+quotable: true
 ---
 
 1958년 8월 29일, 미국 인디애나주 게리의 노동자 가정에서 열 남매 중 여덟째로 태어났다.

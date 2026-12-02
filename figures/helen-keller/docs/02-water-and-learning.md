@@ -5,7 +5,7 @@ kind: biography
 summary: 어둠과 침묵 속에서 '물'이라는 낱말을 깨달은 순간과, 점자와 지화를 익히며 세상과 소통해 나간 과정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Perkins School for the Blind, American Foundation for the Blind)"
 source_url: "https://www.perkins.org/history/people/helen-keller/"
-quotable: false
+quotable: true
 ---
 
 생후 19개월에 시력과 청력을 모두 잃은 헬렌 켈러는 소통할 방법이 없어 깊은 답답함과 분노 속에 유년기를 보냈다. 자신의 뜻이 통하지 않으면 울부짖거나 물건을 집어던지는 발작을 일으키기 일쑤였다. 가족들은 헬렌을 안타까워하면서도 어떻게 가르쳐야 할지 알지 못했다.

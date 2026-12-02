@@ -5,7 +5,7 @@ kind: biography
 summary: 왕위 계승을 둘러싼 골육상쟁, 상왕 퇴위와 함흥 체류, 만년의 불교 귀의와 승하.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '제1차 왕자의 난', 태조실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0051385"
-quotable: false
+quotable: true
 ---
 
 조선 건국 후 태조 이성계는 둘째 부인 신덕왕후 강씨를 몹시 총애하여 그녀의 막내아들 방석을 세자로 세웠다.

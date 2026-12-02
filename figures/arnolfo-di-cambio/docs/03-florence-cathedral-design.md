@@ -5,7 +5,7 @@ kind: analysis
 summary: 1296년 대성당 초대 총감독으로 임명되어 장대한 평면과 팔각형 교차부를 설계하고 서쪽 정면을 조각한 과정을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (오페라 델 두오모 공식 기록)"
 source_url: "https://duomo.firenze.it/en/discover/cathedral"
-quotable: false
+quotable: true
 ---
 
 13세기 말, 번영을 누리던 피렌체 공화국은 이웃 경쟁 도시였던 시에나나 피사의 성당보다 훨씬 더 웅장하고 아름다운 대성당을 짓기로 결정했다. 1296년 피렌체 시 정부는 이미 조각과 건축 분야에서 명성을 떨치던 아르놀포 디 캄비오를 수석 건축 감독으로 임명했다.

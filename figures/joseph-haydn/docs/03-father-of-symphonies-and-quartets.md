@@ -5,7 +5,7 @@ kind: analysis
 summary: 교향곡과 현악 사중주를 크게 발전시킨 과정과 놀람 교향곡·황제 사중주에 담긴 위트를 살펴봅니다.
 source: "AI 초안 — 교사 검토 전 (에스테르하지 재단 하이든 자료)"
 source_url: "https://esterhazy.at/joseph-haydn/joseph-haydns-werdegang/joseph-haydn"
-quotable: false
+quotable: true
 ---
 
 하이든은 오늘날 교향악단과 실내악 연주회에서 듣는 음악 형식이 자리 잡는 데 큰 역할을 했다.

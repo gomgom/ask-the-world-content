@@ -5,7 +5,7 @@ kind: biography
 summary: 묵자에 관해 확인할 수 있는 사실이 많지 않고 《묵자》는 여러 시대에 걸쳐 형성되었음을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (Stanford Encyclopedia of Philosophy, Mohism)"
 source_url: "https://plato.stanford.edu/entries/mohism/"
-quotable: false
+quotable: true
 ---
 
 묵자의 정확한 생몰년과 출생지는 알려져 있지 않다. 그는 고대 중국 전국시대에 활동했으며, 묵가의 창시자로 전해진다.

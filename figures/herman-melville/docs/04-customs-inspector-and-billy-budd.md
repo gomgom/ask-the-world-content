@@ -5,7 +5,7 @@ kind: biography
 summary: 1866년부터 1885년까지 19년간의 뉴욕항 세관 검사관 근무, 시집 《전쟁 시편》과 장시 《클라렐》, 말년의 유작 중편소설 《빌리 버드》를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Billy Budd')"
 source_url: "https://www.britannica.com/topic/Billy-Budd-by-Melville"
-quotable: false
+quotable: true
 ---
 
 계속된 출판 실패로 빚이 늘어나고 건강이 나빠지자 허먼 멜빌은 1856년부터 1857년까지 유럽과 지중해, 팔레스타인 성지를 여행했다.

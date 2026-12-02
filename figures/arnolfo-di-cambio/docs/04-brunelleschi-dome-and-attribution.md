@@ -5,7 +5,7 @@ kind: analysis
 summary: 대성당의 거대한 돔을 완성한 브루넬레스키와의 시대적·역할적 차이, 조토의 종탑과의 구분, 원래 조각의 보존 현황을 정리합니다.
 source: "AI 초안 — 교사 검토 전 (오페라 델 두오모 및 르네상스 건축사)"
 source_url: "https://duomo.firenze.it/en/discover/cathedral"
-quotable: false
+quotable: true
 ---
 
 피렌체 대성당을 떠올릴 때 사람들은 가장 먼저 하늘을 붉게 물들이는 거대한 돔(쿠폴라)을 생각한다. 그러나 이 거대한 돔을 실제로 올린 인물은 아르놀포 디 캄비오가 아니라, 그로부터 100여 년 뒤에 활약한 르네상스의 천재 건축가 필리포 브루넬레스키이다.

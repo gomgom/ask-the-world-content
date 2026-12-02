@@ -5,7 +5,7 @@ kind: timeline
 summary: 1836년 생제르맹뒤발 출생부터 파리 음악원 수련, 발레 코펠리아와 실비아, 오페라 라크메 발표와 1891년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (파리 필하모니 음악박물관 들리브 전기)"
 source_url: "https://pad.philharmoniedeparis.fr/0043759-biographie-leo-delibes.aspx"
-quotable: false
+quotable: true
 ---
 
 1836년 2월 21일 프랑스 사르트주 생제르맹뒤발에서 태어났다.

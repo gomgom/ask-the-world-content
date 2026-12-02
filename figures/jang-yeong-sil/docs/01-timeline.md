@@ -5,7 +5,7 @@ kind: timeline
 summary: 15세기 초 동래현 관노 시절부터 세종 대의 과학기구 제작, 1442년 파직까지의 사료 기록.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '장영실', 세종실록)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0048697"
-quotable: false
+quotable: true
 ---
 
 정확한 출생 연도는 알려져 있지 않다. 동래현의 관노로 지내다가 기술적 재능을 인정받았다.

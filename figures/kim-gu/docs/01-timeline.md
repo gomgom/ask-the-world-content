@@ -5,7 +5,7 @@ kind: timeline
 summary: 1876년 해주 출생부터 치하포 의거, 상하이 임시정부 수호, 한인애국단과 광복군 창설, 나의 소원과 1949년 서거까지의 기록.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '김구')"
 source_url: "https://encykorea.aks.ac.kr/Article/E0008753"
-quotable: false
+quotable: true
 ---
 
 1876년 8월 29일(음력 7월 11일) 황해도 해주 백운방 텃골에서 태어났다(어릴 때 이름은 김창암).

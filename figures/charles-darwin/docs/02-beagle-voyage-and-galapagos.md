@@ -5,7 +5,7 @@ kind: biography
 summary: 1831년부터 1836년까지 이어진 비글호 세계 일주 항해와 남아메리카 화석 발굴, 갈라파고스 제도 생물 표본 수집 과정을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Charles Darwin'; 육지이구아나는 다윈 『비글호 항해기』를 인용한 위키백과 'Galápagos land iguana')"
 source_url: "https://www.britannica.com/biography/Charles-Darwin/The-Beagle-voyage"
-quotable: false
+quotable: true
 ---
 
 찰스 다윈은 1831년 8월 스승 존 스티븐스 헨슬로 교수의 추천을 받았다.

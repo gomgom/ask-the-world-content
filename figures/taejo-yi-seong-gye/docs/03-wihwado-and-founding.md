@@ -5,7 +5,7 @@ kind: event
 summary: 1388년 위화도 회군의 4불가론, 신진사대부와의 연합, 과전법 실시와 1392년 새 왕조 건국.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '위화도회군', 고려사절요)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0041212"
-quotable: false
+quotable: true
 ---
 
 1388년 명나라가 철령 이북의 고려 땅을 직속령으로 삼겠다고 통보해 오자 고려 조정은 격론에 휩싸였다.

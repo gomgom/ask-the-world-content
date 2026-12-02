@@ -5,7 +5,7 @@ kind: biography
 summary: 시청각 중복 장애를 딛고 학업을 마치고, 전 세계를 누비며 장애인 인권과 평화를 위해 헌신한 일생을 정리합니다.
 source: "AI 초안 — 교사 검토 전 (American Foundation for the Blind, Perkins School for the Blind)"
 source_url: "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology"
-quotable: false
+quotable: true
 ---
 
 - 1880년 6월 27일: 미국 앨라배마주 터스컴비아(Tuscumbia)의 아이비 그린(Ivy Green) 저택에서 아서 켈러와 케이트 애덤스 켈러의 맏딸로 태어났다.

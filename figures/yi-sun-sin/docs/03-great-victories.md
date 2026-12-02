@@ -5,7 +5,7 @@ kind: event
 summary: 옥포, 사천, 당포에서의 연승과 학익진 전법으로 해상권을 장악한 한산도대첩의 기록.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '한산도대첩', 임진장초)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0061676"
-quotable: false
+quotable: true
 ---
 
 1592년 4월(음력) 왜군이 파죽지세로 한양을 향해 북진하자 육지의 방어선은 속속 무너졌다.

@@ -5,7 +5,7 @@ kind: timeline
 summary: 1539년 서얼 출생부터 내의원 입속, 임진왜란 호종과 호성공신 책봉, 유배와 석방, 1615년 별세까지의 생애를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (한국민족문화대백과사전 '허준')"
 source_url: "https://encykorea.aks.ac.kr/Article/E0063152"
-quotable: false
+quotable: true
 ---
 
 허준은 1539년(중종 34년) 무관 가문 출신의 허론과 영광 김씨 사이에서 서자(서얼)로 태어난 조선 중기의 의관이다.

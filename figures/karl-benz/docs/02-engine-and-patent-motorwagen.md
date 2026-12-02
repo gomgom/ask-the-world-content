@@ -5,7 +5,7 @@ kind: biography
 summary: 1879년 2행정 가스 엔진 시운전 성공, 1883년 벤츠 앤 치에 설립, 1886년 1월 29일 가솔린 3륜 자동차 특허(제37435호) 출원 과정을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica, 독일 제국 특허 제37435호 기록)"
 source_url: "https://www.britannica.com/biography/Karl-Benz"
-quotable: false
+quotable: true
 ---
 
 카를 벤츠는 1870년대 중반 경제 불황으로 철물 작업장이 어려움을 겪자 새로운 돌파구로 소형 내연기관 개발에 매달렸다.

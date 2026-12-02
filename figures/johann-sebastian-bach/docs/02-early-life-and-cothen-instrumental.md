@@ -5,7 +5,7 @@ kind: biography
 summary: 부모를 잃은 역경과 배움에 대한 열정, 오르간 명인으로의 성장, 쾨텐 궁정악장 시절 꽃피운 불멸의 기악 음악들을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (라이프치히 바흐 아카이브 연표)"
 source_url: "https://www.bachmuseumleipzig.de/en/neutral/johann-sebastian-bach-%E2%94%80-chronology"
-quotable: false
+quotable: true
 ---
 
 요한 제바스티안 바흐는 1685년 독일 중부의 아이제나흐에서 태어났다. 바흐 가문은 독일 전역에서 음악가로 이름을 떨친 유서 깊은 집안이었으나, 어린 시절은 평탄하지 않았다. 바흐는 열 살이 되기 전에 어머니와 아버지를 차례로 여의고 고아가 되었다.

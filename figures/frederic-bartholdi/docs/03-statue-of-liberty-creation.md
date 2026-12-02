@@ -5,7 +5,7 @@ kind: event
 summary: 미국 독립 100주년을 위한 거대 기념비 구상과 레푸세 공법, 여신상이 품은 상징의 의미.
 source: "AI 초안 — 교사 검토 전 (미국 국립공원관리청 NPS 자료)"
 source_url: "https://www.nps.gov/stli/learn/historyculture/frederic-auguste-bartholdi.htm"
-quotable: false
+quotable: true
 ---
 
 바르톨디의 회고에 따르면 1865년 파리 근교의 만찬에서 법학자 에두아르 드 라불레는 미국의 노예제 폐지와 독립 100주년을 축하하는 기념비를 세우자고 제안했다.

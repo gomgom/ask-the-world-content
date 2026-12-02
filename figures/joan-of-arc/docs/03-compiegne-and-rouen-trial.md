@@ -5,7 +5,7 @@ kind: biography
 summary: 파리 공방전 부상, 1430년 5월 콩피에뉴 전투에서 부르고뉴군에 포로로 잡혀 잉글랜드에 넘겨진 과정, 1431년 피에르 코숑 주교가 주재한 루앙 종교 재판을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Saint Joan of Arc')"
 source_url: "https://www.britannica.com/biography/Saint-Joan-of-Arc"
-quotable: false
+quotable: true
 ---
 
 1429년 7월 랭스 대관식 뒤 샤를 7세와 궁정 귀족들은 부르고뉴 공국과 외교 협상을 통한 휴전을 선호했다.

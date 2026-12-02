@@ -5,7 +5,7 @@ kind: biography
 summary: 서유럽 형식과 러시아 정서의 조화, 클린에서의 작곡 생활, 《교향곡 제5번》과 마지막 작품 《교향곡 제6번》(비창)의 독창적 구성을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Pyotr Ilyich Tchaikovsky')"
 source_url: "https://www.britannica.com/biography/Pyotr-Ilyich-Tchaikovsky"
-quotable: false
+quotable: true
 ---
 
 19세기 후반 러시아 음악계에서는 발라키레프, 무소륵스키, 림스키코르사코프 등 러시아 5인조가 서유럽 음악 전통을 배격하고 민족주의 음악을 주장했다.

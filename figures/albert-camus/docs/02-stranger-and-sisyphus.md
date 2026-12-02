@@ -5,7 +5,7 @@ kind: biography
 summary: 알제리 기자 활동에 이어 1942년 발표한 소설 《이방인》과 철학 에세이 《시지프 신화》를 통해 부조리의 개념과 삶을 끝까지 긍정하는 태도를 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'The Stranger', 'The Myth of Sisyphus')"
 source_url: "https://www.britannica.com/topic/The-Myth-of-Sisyphus"
-quotable: false
+quotable: true
 ---
 
 알베르 카뮈는 알제 대학교를 졸업한 뒤 극단을 만들어 연극을 무대에 올렸다.

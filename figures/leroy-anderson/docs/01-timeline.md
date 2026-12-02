@@ -5,7 +5,7 @@ kind: timeline
 summary: 1908년 케임브리지 출생부터 하버드 학업, 보스턴 팝스와의 협업, 명작 관현악 소품 발표와 1975년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (리로이 앤더슨 공식 사이트 전기)"
 source_url: "http://www.leroyanderson.com/biography.php"
-quotable: false
+quotable: true
 ---
 
 1908년 6월 29일 미국 매사추세츠주 케임브리지에서 스웨덴 이민자 부모 밑에서 태어났다.

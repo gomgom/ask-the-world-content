@@ -5,7 +5,7 @@ kind: biography
 summary: 콜마르에서의 성장, 이집트 여행이 준 거대 조각의 영감, 그리고 조국을 위한 《벨포르의 사자》 완성.
 source: "AI 초안 — 교사 검토 전 (벨포르 시립박물관 및 브리태니커)"
 source_url: "https://www.britannica.com/biography/Frederic-Auguste-Bartholdi"
-quotable: false
+quotable: true
 ---
 
 바르톨디는 두 살 때 아버지를 여의고 강인한 어머니 샤를로트의 엄격하면서도 따뜻한 훈육 아래 성장했다.

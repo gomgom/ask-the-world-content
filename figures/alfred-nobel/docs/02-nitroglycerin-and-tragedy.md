@@ -5,7 +5,7 @@ kind: biography
 summary: 니트로글리세린 연구와 1863년 점화 장치 특허, 1864년 폭발 사고를 다룹니다.
 source: "AI 초안 — 교사 검토 전 (NobelPrize.org, 1996년 노벨상 시상식 개회사)"
 source_url: "https://www.nobelprize.org/ceremonies/1996-opening-address"
-quotable: false
+quotable: true
 ---
 
 알프레드 노벨은 1833년 스웨덴 스톡홀름에서 발명가이자 공학자였던 이마누엘 노벨의 셋째 아들로 태어났다. 어릴 때 아버지가 사업을 하던 러시아 상트페테르부르크로 건너가 가정교사들로부터 화학, 자연과학, 여러 외국어를 배우며 학문적 기초를 탄탄히 닦았다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 미국 시각장애인협회(AFB) 활동과 세계 35개국 순방, 여성 참정권과 반전 평화 운동에 헌신한 사회적 실천을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (American Foundation for the Blind, Perkins School for the Blind)"
 source_url: "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology"
-quotable: false
+quotable: true
 ---
 
 대학을 졸업한 후 헬렌 켈러는 조용한 서재에 머무르지 않고, 사회의 가장 그늘진 곳에 있는 사람들을 위한 실천적인 활동에 나섰다.

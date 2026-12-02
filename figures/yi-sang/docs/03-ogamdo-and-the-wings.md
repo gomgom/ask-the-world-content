@@ -5,7 +5,7 @@ kind: biography
 summary: 신문 연재 중단이라는 전대미문의 사건을 낳은 시 〈오감도〉와, 한국 모더니즘 소설의 정점으로 꼽히는 〈날개〉를 다룹니다.
 source: "AI 초안 — 교사 검토 전 (한국학중앙연구원 한국민족문화대백과사전)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0044568"
-quotable: false
+quotable: true
 ---
 
 1934년 7월 24일, 이상은 구인회 동료 이태준이 학예부장을 맡고 있던 일간지 《조선중앙일보》에 연작시 〈오감도(烏瞰圖)〉를 싣기 시작했다.

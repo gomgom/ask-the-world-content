@@ -5,7 +5,7 @@ kind: timeline
 summary: 1877년 칼프 출생부터 1891년 마울브론 신학교 입학과 중퇴, 시계 공장과 서점 근무, 1904년 《페터 카멘친트》와 1906년 《수레바퀴 아래서》 출간을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (NobelPrize.org, Encyclopaedia Britannica 'Hermann Hesse')"
 source_url: "https://www.nobelprize.org/prizes/literature/1946/hesse/biographical/"
-quotable: false
+quotable: true
 ---
 
 헤르만 헤세는 1877년 7월 2일 독일 남서부 검은 숲(슈바르츠발트) 지역의 칼프(Calw)에서 태어난 시인이자 소설가다.

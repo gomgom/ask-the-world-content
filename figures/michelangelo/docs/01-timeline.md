@@ -5,7 +5,7 @@ kind: timeline
 summary: 1475년 카프레세 출생부터 피에타, 다비드, 시스티나 천장화 제작과 1564년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (바티칸 박물관 및 브리태니커)"
 source_url: "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina.html"
-quotable: false
+quotable: true
 ---
 
 1475년 3월 6일 피렌체 근교의 카프레세에서 태어났다.

@@ -5,7 +5,7 @@ kind: analysis
 summary: 《묵자》에 묵자가 공수반과 방어 방법을 겨루었다고 전하는 이야기를 역사적 사실과 구별해 소개합니다.
 source: "AI 초안 — 교사 검토 전 (Chinese Text Project, 《묵자》 공수편)"
 source_url: "https://ctext.org/mozi/gong-shu"
-quotable: false
+quotable: true
 ---
 
 《묵자》 공수편에는 초나라가 송나라를 공격하려 하자 묵자가 이를 막으러 갔다는 이야기가 실려 있다. 책의 이야기에서 묵자는 초나라의 기술자 공수반이 만든 공격 장치에 맞서 방어 방법을 보여 준다.

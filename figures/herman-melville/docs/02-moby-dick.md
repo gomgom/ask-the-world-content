@@ -5,7 +5,7 @@ kind: biography
 summary: 너새니얼 호손과의 교류, 에식스호 실화와 흰 고래 모카 딕에서 얻은 영감, 1851년 출간된 《모비 딕》의 주요 인물과 줄거리를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Moby-Dick')"
 source_url: "https://www.britannica.com/topic/Moby-Dick-novel"
-quotable: false
+quotable: true
 ---
 
 허먼 멜빌은 1850년 매사추세츠주 서부 버크셔 지역의 피츠필드에 있는 농장 애로헤드(Arrowhead)로 이사해 집필을 이어 갔다.

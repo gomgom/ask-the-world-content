@@ -5,7 +5,7 @@ kind: biography
 summary: 귀족이 아닌 신참자로서의 성장, 아테네와 로도스섬에서의 수사학 공부, 시칠리아 총독 베레스의 탐학을 고발한 법정 승리를 다룹니다.
 source: "AI 초안 — 교사 검토 전 (플루타르코스 《키케로전》 영역본, LacusCurtius)"
 source_url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Cicero*.html"
-quotable: false
+quotable: true
 ---
 
 마르쿠스 툴리우스 키케로는 로마 중심가가 아닌 지방 소도시 아르피눔의 기사 계급 가문에서 태어났다. 로마 공화정의 정치는 대대로 집정관을 배출한 소수의 명문 귀족들이 독점하고 있었기에, 조상 중에 고위 관직을 지낸 사람이 없는 키케로는 '노부스 호모', 즉 신참자라는 멸시와 견제를 받아야 했다.

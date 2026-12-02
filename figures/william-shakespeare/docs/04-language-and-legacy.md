@@ -5,7 +5,7 @@ kind: biography
 summary: 셰익스피어가 영어 어휘와 운율에 미친 영향과 154편의 소네트, 사후 동료들이 펴낸 희곡 전집의 가치를 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Folger Shakespeare Library, British Library)"
 source_url: "https://www.folger.edu/explore/shakespeare-in-print/first-folio/"
-quotable: false
+quotable: true
 ---
 
 윌리엄 셰익스피어는 희곡 대사를 주로 약강 5보격의 무운시로 썼다.

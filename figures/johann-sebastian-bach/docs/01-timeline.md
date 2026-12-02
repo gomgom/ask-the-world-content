@@ -5,7 +5,7 @@ kind: timeline
 summary: 1685년 아이제나흐 출생부터 쾨텐 시절의 기악곡, 라이프치히 칸토르 재직, 마태 수난곡과 1750년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (라이프치히 바흐 아카이브 연표)"
 source_url: "https://www.bachmuseumleipzig.de/en/neutral/johann-sebastian-bach-%E2%94%80-chronology"
-quotable: false
+quotable: true
 ---
 
 1685년 3월 21일(율리우스력, 그레고리력 3월 31일) 독일 튀링겐 아이제나흐에서 시 음악 감독 암브로시우스 바흐의 아들로 태어났다.

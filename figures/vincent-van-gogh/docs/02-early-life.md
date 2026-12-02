@@ -5,7 +5,7 @@ kind: biography
 summary: 목사의 아들로 태어나 화랑 점원과 광산촌 전도사를 거쳐 스물일곱 살에 화가가 된 과정.
 source: "AI 초안 — 교사 검토 전 (반 고흐 미술관 전기 자료)"
 source_url: "https://www.vangoghmuseum.nl/en/art-and-stories/art/vincent-van-gogh"
-quotable: false
+quotable: true
 ---
 
 빈센트 반 고흐의 아버지는 개신교 목사 테오도루스 반 고흐였고, 어머니는 안나 코르넬리아 카르벤투스였다.

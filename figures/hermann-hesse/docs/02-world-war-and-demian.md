@@ -5,7 +5,7 @@ kind: biography
 summary: 제1차 세계대전 반전 호소와 전쟁 포로 도서 구호 활동, 정신분석 상담과 1919년 에밀 싱클레어 가명으로 발표한 소설 《데미안》의 주제를 설명합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Demian')"
 source_url: "https://www.britannica.com/topic/Demian"
-quotable: false
+quotable: true
 ---
 
 1914년 제1차 세계대전이 일어나자 독일의 많은 작가와 지식인들이 전쟁 열기에 휩싸였다.

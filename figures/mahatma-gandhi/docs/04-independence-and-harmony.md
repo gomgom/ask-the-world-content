@@ -5,7 +5,7 @@ kind: biography
 summary: 불가촉천민 차별 철폐 노력, 1942년 인도를 떠나라 운동, 1947년 분리 독립 당시 캘커타에서의 평화 단식과 1948년 서거를 정리합니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Mahatma Gandhi')"
 source_url: "https://www.britannica.com/biography/Mahatma-Gandhi"
-quotable: false
+quotable: true
 ---
 
 마하트마 간디는 영국으로부터 정치적 독립을 이루는 것 못지않게 인도 사회 내부의 신분 차별과 종교 갈등을 치유하는 일이 중요하다고 믿었다.

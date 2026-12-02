@@ -5,7 +5,7 @@ kind: biography
 summary: 스위스 베른 특허청 시절 발표한 네 편의 혁신적 논문과 시공간의 개념을 바꾼 일반 상대성이론의 완성을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (미국물리학회 AIP 전시 'Einstein')"
 source_url: "https://history.aip.org/exhibits/einstein/"
-quotable: false
+quotable: true
 ---
 
 알베르트 아인슈타인은 1902년부터 1909년까지 스위스 베른의 연방 특허청에서 3급 기술 심사관으로 일했다. 그는 발명품의 특허 신청서를 검토하는 일을 했다. 일이 끝난 저녁에는 친구들과 '올림피아 아카데미'라는 독서 모임을 열어 철학과 물리학 책을 함께 읽고 토론했다.

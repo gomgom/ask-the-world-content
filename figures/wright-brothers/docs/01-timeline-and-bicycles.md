@@ -5,7 +5,7 @@ kind: timeline
 summary: 윌버(1867~1912)와 오빌(1871~1948)의 출생, 1878년 아버지가 선물한 장난감 헬리콥터, 인쇄소 운영과 1892년 데이턴 자전거 공방 설립을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Wright brothers')"
 source_url: "https://www.britannica.com/biography/Wright-brothers"
-quotable: false
+quotable: true
 ---
 
 라이트 형제는 형 윌버 라이트(1867~1912)와 동생 오빌 라이트(1871~1948)로 이루어진 미국의 발명가 형제다.

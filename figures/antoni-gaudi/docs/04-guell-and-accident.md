@@ -5,7 +5,7 @@ kind: biography
 summary: 후원자 구엘과의 협력, 구엘 공원 조성, 그리고 비극적인 전차 사고와 안식.
 source: "AI 초안 — 교사 검토 전 (브리태니커 및 유네스코 세계유산 자료)"
 source_url: "https://www.britannica.com/biography/Antoni-Gaudi"
-quotable: false
+quotable: true
 ---
 
 1878년 파리 만국박람회에 출품된 가우디의 독창적인 가죽 장갑 진열대를 본 카탈루냐의 부유한 산업가 에우세비 구엘은 큰 충격을 받았다.

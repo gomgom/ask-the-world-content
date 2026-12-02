@@ -5,7 +5,7 @@ kind: timeline
 summary: 기원전 106년 아르피눔 출생부터 베레스 탄핵, 카틸리나 역모 진압, 추방과 복귀, 필리피카 연설과 기원전 43년 암살까지의 기록.
 source: "AI 초안 — 교사 검토 전 (인터넷 철학 백과사전 IEP 'Cicero', 플루타르코스 《키케로전》)"
 source_url: "https://iep.utm.edu/cicero-roman-philosopher/"
-quotable: false
+quotable: true
 ---
 
 기원전 106년 1월 3일 로마 남동쪽의 아르피눔에서 기사 계급의 아들로 태어났다.

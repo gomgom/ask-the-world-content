@@ -5,7 +5,7 @@ kind: analysis
 summary: 북방 전선의 경험과 《명상록》에 담긴 스토아 철학의 성찰을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (스탠퍼드 철학 백과사전 'Marcus Aurelius', 《명상록》)"
 source_url: "https://plato.stanford.edu/entries/marcus-aurelius/"
-quotable: false
+quotable: true
 ---
 
 역병의 참상이 채 가시기도 전에, 북방의 게르만 부족인 마르코만니족과 콰디족이 다뉴브강을 건너 제국 국경을 대대적으로 침공했다. 이탈리아 북부까지 약탈당하는 초유의 위기 속에서, 마르쿠스 아우렐리우스는 황궁을 떠나 직접 총사령관으로서 군대를 이끌고 전선으로 향했다.

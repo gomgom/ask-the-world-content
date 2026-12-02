@@ -5,7 +5,7 @@ kind: biography
 summary: 파리 음악원 수련, 극장 현장 경험, 1870년 발레 코펠리아의 대성공과 민속 춤곡의 과감한 도입을 설명합니다.
 source: "AI 초안 — 교사 검토 전 (파리 필하모니 음악박물관 들리브 전기)"
 source_url: "https://pad.philharmoniedeparis.fr/0043759-biographie-leo-delibes.aspx"
-quotable: false
+quotable: true
 ---
 
 레오 들리브는 어린 시절부터 뛰어난 음악적 재능을 보여 명문 파리 국립음악원에 입학했다. 그는 유명한 낭만주의 발레 《지젤》의 작곡가인 아돌프 아당을 스승으로 모시고 작곡을 배웠다. 스승 밑에서 들리브는 무대 위 무용수들의 동작과 극적인 호흡을 음악으로 살려내는 감각을 철저하게 익혔다.

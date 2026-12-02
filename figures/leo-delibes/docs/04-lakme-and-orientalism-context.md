@@ -5,7 +5,7 @@ kind: analysis
 summary: 오페라 라크메의 꽃의 이중창과 종의 노래, 19세기 유럽의 오리엔탈리즘 배경과 음악적 성취를 객관적으로 정리합니다.
 source: "AI 초안 — 교사 검토 전 (파리 필하모니 음악박물관 들리브 전기)"
 source_url: "https://pad.philharmoniedeparis.fr/0043759-biographie-leo-delibes.aspx"
-quotable: false
+quotable: true
 ---
 
 1883년 4월, 들리브는 파리 오페라 코미크 극장에서 오페라 《라크메》를 발표하여 다시 한번 유럽 음악계를 매료시켰다. 19세기 영국 통치 아래의 인도를 배경으로 한 이 작품은 브라만 사제의 딸 라크메와 영국 육군 장교 제럴드의 금지된 비극적 사랑을 다루었다.

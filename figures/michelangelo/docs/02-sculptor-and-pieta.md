@@ -5,7 +5,7 @@ kind: biography
 summary: 석공 마을에서의 어린 시절과 대리석 조각에 대한 열정, 피에타와 다비드상의 탄생.
 source: "AI 초안 — 교사 검토 전 (피렌체 아카데미아 미술관 '다비드' 해설)"
 source_url: "https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/"
-quotable: false
+quotable: true
 ---
 
 미켈란젤로는 어린 시절 피렌체 외곽 세티냐노의 석공 마을 유모 집에서 자라며 망치와 정 소리를 듣고 자랐다.

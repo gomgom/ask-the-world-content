@@ -5,7 +5,7 @@ kind: biography
 summary: 에펠과의 철골 기술 협업, 양국 시민들의 모금 운동과 뉴욕 제막식, 이민자들의 등대.
 source: "AI 초안 — 교사 검토 전 (미국 국립공원관리청 자유의 여신상 자료)"
 source_url: "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm"
-quotable: false
+quotable: true
 ---
 
 거대한 구리 껍데기가 뉴욕만의 거센 비바람과 태풍을 견디기 위해서는 고도의 공학 기술이 절실했다.

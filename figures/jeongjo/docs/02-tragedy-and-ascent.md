@@ -5,7 +5,7 @@ kind: biography
 summary: 사도세자의 죽음과 효장세자로 이어지는 왕위 계승 관계, 1776년 즉위.
 source: "AI 초안 — 교사 검토 전 (영조실록 및 정조실록)"
 source_url: "https://sillok.history.go.kr/popup/viewer.do?id=kva_10003010_004"
-quotable: false
+quotable: true
 ---
 
 정조의 본명은 이산(李祘)이었으며 태어나면서부터 영조의 각별한 기대 속에 세손으로 길러졌다.

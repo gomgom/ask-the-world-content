@@ -5,7 +5,7 @@ kind: biography
 summary: 뛰어난 절대음감과 조기 작곡, 아버지 레오폴트와 함께한 유럽 각국 궁정 순회 연주 여행.
 source: "AI 초안 — 교사 검토 전 (브리태니커 및 모차르테움 자료)"
 source_url: "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart"
-quotable: false
+quotable: true
 ---
 
 모차르트는 뛰어난 바이올린 교육자이자 작곡가였던 아버지 레오폴트의 철저한 음악 훈련을 받았다.

@@ -5,7 +5,7 @@ kind: timeline
 summary: 1756년 잘츠부르크 출생부터 유럽 신동 여행, 빈에서의 전성기와 1791년 사망까지의 기록.
 source: "AI 초안 — 교사 검토 전 (잘츠부르크 모차르테움 재단)"
 source_url: "https://mozarteum.at/en/wolfgang-amade-mozart"
-quotable: false
+quotable: true
 ---
 
 1756년 1월 27일 오스트리아 잘츠부르크 게트라이데가세에서 궁정 부악장 레오폴트 모차르트의 아들로 태어났다.

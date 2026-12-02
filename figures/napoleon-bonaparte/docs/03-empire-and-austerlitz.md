@@ -5,7 +5,7 @@ kind: biography
 summary: 1804년 황제 대관식, 1805년 트라팔가르 해전 패배와 아우스터리츠 전투 승리, 신성 로마 제국 해체와 1806년 대륙봉쇄령을 다룹니다.
 source: "AI 초안을 교사가 대조·수정 (Encyclopaedia Britannica 'Napoleon I')"
 source_url: "https://www.britannica.com/biography/Napoleon-I"
-quotable: false
+quotable: true
 ---
 
 나폴레옹 보나파르트는 국민투표를 거쳐 1804년 12월 2일 파리 노트르담 대성당에서 프랑스 황제(나폴레옹 1세)로 즉위했다.

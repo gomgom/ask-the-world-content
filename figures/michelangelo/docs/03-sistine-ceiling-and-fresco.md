@@ -5,7 +5,7 @@ kind: event
 summary: 조각가를 자처하던 미켈란젤로가 교황의 명령으로 4년간 혼신을 다해 시스티나 천장화를 완성한 과정.
 source: "AI 초안 — 교사 검토 전 (바티칸 박물관 공식 해설)"
 source_url: "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina.html"
-quotable: false
+quotable: true
 ---
 
 1508년 교황 율리오 2세는 미켈란젤로를 로마로 불러 바티칸 시스티나 성당의 천장에 그림을 그릴 것을 명령했다.

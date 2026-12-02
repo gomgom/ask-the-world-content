@@ -5,7 +5,7 @@ kind: biography
 summary: 1442년 임금의 가마 파손 사건으로 인한 의금부 국문과 파직, 그리고 이후의 사료적 한계.
 source: "AI 초안 — 교사 검토 전 (한국민족문화대백과사전 '장영실', 세종실록 24년 기사)"
 source_url: "https://encykorea.aks.ac.kr/Article/E0048697"
-quotable: false
+quotable: true
 ---
 
 1442년(세종 24년) 3월(음력) 세종은 지병을 치료하기 위해 온천으로 행차를 떠날 계획을 세웠다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 여성의 몸을 옥죄던 코르셋과 거추장스러운 장식을 걷어내고, 저지 원단으로 활동성과 자유를 선사한 과정을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Encyclopaedia Britannica, The Metropolitan Museum of Art)"
 source_url: "https://www.metmuseum.org/toah/hd/chan/hd_chan.htm"
-quotable: false
+quotable: true
 ---
 
 20세기 초 유럽의 여성 복식은 화려했지만 여성의 몸을 심하게 억압하고 있었다. 가는 허리를 만들기 위해 숨을 쉬기 힘들 정도로 몸을 꽉 조이는 코르셋을 착용해야 했고, 땅에 끌리는 무거운 치마와 여러 겹의 속치마, 커다란 깃털 모자는 여성의 자유로운 움직임을 제한했다.

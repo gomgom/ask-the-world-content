@@ -5,7 +5,7 @@ kind: biography
 summary: 제2차 세계대전 때의 행적과 그에 대한 비판, 스위스에서 지낸 시기, 1954년 일흔 살에 패션계로 돌아온 일을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (Encyclopaedia Britannica, The Metropolitan Museum of Art)"
 source_url: "https://www.britannica.com/biography/Coco-Chanel"
-quotable: false
+quotable: true
 ---
 
 1939년 제2차 세계대전이 일어나자 샤넬은 파리의 의상실을 닫았다. 프랑스가 나치 독일군에 점령된 기간 동안 그는 파리 리츠 호텔에 머물렀고, 독일 장교 한스 귄터 폰 딩클라게와 가깝게 지냈다. 1941년에는 유대인인 베르타이머 가족이 경영하던 향수 회사의 경영권을 되찾으려고 점령 당국의 유대인 재산 관련 법을 이용하려 했다. 1943년에서 1944년 사이에는 독일 정보기관이 꾸민 계획(모델후트 작전)에 따라, 친분이 있던 영국 총리 처칠과 연락을 꾀하는 일에 관여했다.

@@ -5,7 +5,7 @@ kind: biography
 summary: 하버드에서의 탄탄한 정통 음악 교육, 뛰어난 언어 능력, 제2차 세계대전 당시 미 육군 정보장교로 복무했던 독특한 이력을 다룹니다.
 source: "AI 초안 — 교사 검토 전 (리로이 앤더슨 공식 사이트 전기)"
 source_url: "http://www.leroyanderson.com/biography.php"
-quotable: false
+quotable: true
 ---
 
 리로이 앤더슨은 스웨덴에서 미국으로 건너온 이민자 가정에서 태어났다. 그의 부모는 음악을 사랑하여 아들에게 피아노, 트롬본, 튜바 등 다양한 악기를 배우게 했다.
